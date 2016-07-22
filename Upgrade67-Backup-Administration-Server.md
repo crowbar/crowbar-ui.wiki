@@ -9,7 +9,10 @@
 | 1.1   | Create Backup button  | This button will be always enabled. When the user clicks on it a database backup will be created. A spinner will be displayed (see Annotation #1.1.4) if the action takes more than 2 seconds.  |
 | 2   | Main Control Area  | This area contains the "Next" and "Cancel" buttons which control the main flow of the wizard.  |
 | 2.1   | Cancel Button  | This button is always enabled although styled differently than other buttons. It cancels the current process and returns the cloud to the state before starting the upgrade.  |
-| 2.2   | Next Button  | This button will be disabled by default until a backup is created. When the user clicks on it, the user will be redirected to [Administration Server Repository Checks page](upgrade-admin-repos-checks-page).  |
+| 2.2   | Next Button  | This button will be disabled by default until a backup is created. When the user clicks on it, the user will be redirected to [Administration Server Repository Checks Page](Upgrade67-Administration-Server-Repository-Checks).  |
+| 3 | Status Section | This section shows the overall status and current step of the upgrade process. |
+| 3.1 | Status Item | All steps necessary to upgrade the cloud is displayed here. The current step is displayed to the user |
+
 
 
 ## Business Rules
