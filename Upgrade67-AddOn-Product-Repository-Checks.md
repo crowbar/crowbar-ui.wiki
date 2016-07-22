@@ -26,10 +26,10 @@
 7. "Next" button will be disabled at start, and until all administration server repositories checks pass successfully.
 8. "Next" button will redirect the user to [Migrate Nodes and Finish Upgrade](Upgrade67-Nodes).
 
-## Acceptance Criteria
-### AC.UPGRADE.ADMIN.REPOS.CHECK.01
-### AC.UPGRADE.ADMIN.REPOS.CHECK.02
-### AC.UPGRADE.ADMIN.REPOS.CHECK.03
+## Test Cases
+### TC.UPGRADE.ADMIN.REPOS.CHECK.01
+### TC.UPGRADE.ADMIN.REPOS.CHECK.02
+### TC.UPGRADE.ADMIN.REPOS.CHECK.03
 
 ## User Stories
 - (A list of Trello cards to track the implementation of this page)
