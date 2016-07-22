@@ -8,7 +8,7 @@
 | # | Component | Description |
 | -------- | -------- | -------- |
 | 1   | Administration Server Repository Check Section  | Administration Server repository checks container that inform the user what requirements needs to be met before moving forward with the upgrade process |
-| 1.1   | Administration Server Repository Item   | Name of the preliminary check and it's status  |
+| 1.1   | Administration Server Repository Item   | Name of the Administration Server Repository Item and it's Status  |
 | 1.2   | Check Again Button  | This button will be enabled by default. Once the user clicks on it, it will be disabled. A spinner will be displayed if the action takes more than 2 seconds. The button will be enabled if any preliminary check failed.  |
 | 2   | Main Control Area  | This area contains the "Next" and "Cancel" buttons which control the main flow of the wizard.  |
 | 2.1   | Cancel Button  | This button is always enabled although styled differently than other buttons. It cancels the current process and returns the cloud to the state before starting the upgrade.  |
