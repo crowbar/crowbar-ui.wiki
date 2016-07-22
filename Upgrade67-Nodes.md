@@ -5,14 +5,14 @@
 ## Annotations
 | # | Component | Description |
 | -------- | -------- | -------- |
-| 1 |  |  |
-| 1.1 | "Finish Non-Disruptive Upgrade" button |  |
-| 1.2 | List of steps |  |
-| 1.2.1 | Current state of step |  |
-| 2 | Footer |  |
-| 2.1 | "Finish" button |  |
-| 3 | List of steps |  |
-| 3.1 | Step details |  |
+| 1 | Upgrade Node Section |  |
+| 1.1 | "Finish Non-Disruptive Upgrade" button | Initiates the actions to migrate control and compute nodes to cloud 7 including the re-applying of barclamps |
+| 1.2 | List of steps | This lists all the necessary steps and overview information as the total status |
+| 1.2.1 | Current state of step | This lists the detailed information about the state of current node (either control node or compute node |
+| 2   | Main Control Area  | This area contains the "Finish" button which controls the main flow of the wizard.  |
+| 2.1   | Finish Button  | This button will be disabled by default until the migration and re-applying of barclamps returns success. When the user clicks on it, the user will be redirected to the crowbar dashboard of SUSE OpenStack Cloud 7.  |
+| 3 | Status Section | This section shows the overall status and current step of the upgrade process. |
+| 3.1 | Status Item | All steps necessary to upgrade the cloud is displayed here. The current step is displayed to the user. No user interaction is possible. |
 
 # Business Rules
 1. Upgrade Node page can only be accessed by the Crowbar Administrator.
