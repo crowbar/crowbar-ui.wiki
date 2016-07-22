@@ -5,7 +5,7 @@
 ## Annotations
 | # | Component | Description |
 | -------- | -------- | -------- |
-| 1 | Upgrade Node Section |  |
+| 1 | Upgrade Node Section | The section allows a user to begin upgrading control and computer nodes as well as re-applying all barclamps automatically. |
 | 1.1 | "Finish Non-Disruptive Upgrade" button | Initiates the actions to migrate control and compute nodes to cloud 7 including the re-applying of barclamps |
 | 1.2 | List of steps | This lists all the necessary steps and overview information as the total status |
 | 1.2.1 | Current state of step | This lists the detailed information about the state of current node (either control node or compute node |
