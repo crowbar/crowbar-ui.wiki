@@ -1,4 +1,4 @@
-# Wireframes
+## Wireframes
 ### Landing Page - Preliminary Checks
 ![Preliminary Checks](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%201.png)
 ### Landing Page - Checks Complete
@@ -12,7 +12,7 @@
 | 1.2   | Check Again Button  | This button will be enabled by default. Once the user clicks on it, it will be disabled. A spinner will be displayed (see Annotation #1.1.4) if the action takes more than 2 seconds. The button will be enabled if any preliminary check failed.  |
 | 2   | Begin Upgrade Button   | This button will be enabled when the preliminary checks all return success. When the user clicks this button, the upgrade wizard will be displayed  |
 
-# Business Rules
+## Business Rules
 1. Upgrade process flow can only be accessed by the Crowbar Administrator.
 2. Crowbar Administrator must successfully run preliminary checks.
 3. Preliminary checks for the Upgrade flow consist on:
@@ -30,8 +30,8 @@
     2. The user will be informed of the error in a flash message. 
     3. The "Begin Upgrade" button will stay enabled and the user may start the process again.
 
-# Acceptance Criteria
-## AC.UPGRADE.LANDING.01
+## Acceptance Criteria
+### AC.UPGRADE.LANDING.01
 1. Given I am Crowbar Administrator
 2. And I have a Suse Cloud 6
 3. And I have all maintenance updates installed
@@ -44,8 +44,8 @@
 9. Then I will not see error messages
 10. And I will see Begin Upgrade button enabled
 
-## AC.UPGRADE.LANDING.02
-## AC.UPGRADE.LANDING.03
+### AC.UPGRADE.LANDING.02
+### AC.UPGRADE.LANDING.03
 
-# User Stories
+## User Stories
 - (A list of Trello cards to track the implementation of this page)
