@@ -1,12 +1,12 @@
 # Wireframes
 ### Landing Page - Preliminary Checks
-![](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%201.png)
+![Preliminary Checks](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%201.png)
 ### Landing Page - Checks Complete
-![](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%201a.png)
+![Checks Complete](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%201a.png)
 
 ## Annotations
 | # | Component | Description |
-| --- | -------- | -------- |
+| -- | -------- | -------- |
 | 1   | Preliminary Check Section  | Preliminary Checks container that inform the user what requirements needs to be met before moving forward with the upgrade process |
 | 1.1   | Preliminary Check Item   | Name of the Preliminary check  |
 | 1.2   | Check Again Button  | This button will be enabled by default. Once the user clicks on it, it will be disabled. A spinner will be displayed (see Annotation #1.1.4) if the action takes more than 2 seconds. The button will be enabled if any preliminary check failed.  |
