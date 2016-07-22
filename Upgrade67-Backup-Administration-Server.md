@@ -11,7 +11,7 @@
 | 2.1   | Cancel Button  | This button is always enabled although styled differently than other buttons. It cancels the current process and returns the cloud to the state before starting the upgrade.  |
 | 2.2   | Next Button  | This button will be disabled by default until a backup is created. When the user clicks on it, the user will be redirected to [Administration Server Repository Checks Page](Upgrade67-Administration-Server-Repository-Checks).  |
 | 3 | Status Section | This section shows the overall status and current step of the upgrade process. |
-| 3.1 | Status Item | All steps necessary to upgrade the cloud is displayed here. The current step is displayed to the user |
+| 3.1 | Status Item | All steps necessary to upgrade the cloud is displayed here. The current step is displayed to the user. No user interaction is possible. |
 
 
 
