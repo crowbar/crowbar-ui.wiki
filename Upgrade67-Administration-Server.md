@@ -5,13 +5,19 @@
 ### Annotations
 | # | Component | Description |
 | -------- | -------- | -------- |
-| 1.1.3   | Upgrade Admin Server button  | This button will be enabled by default. Once the user clicks on it, it will be disabled. A spinner will be displayed (see Annotation #1.1.4) if the action takes more than 2 seconds.  |
+| 1 | Upgrade Section | This section contains information about upgrading the administration server as well as a button to trigger the upgrade. 
+| 1.1   | Upgrade Admin Server button  | This button will be enabled by default. Once the user clicks on it, it will be disabled. A spinner will be displayed (see Annotation #1.1.4) if the action takes more than 2 seconds.  |
+| 2   | Main Control Area  | This area contains the "Next" and "Cancel" buttons which control the main flow of the wizard.  |
+| 2.1   | Cancel Button  | This button is always enabled although styled differently than other buttons. It cancels the current process and returns the cloud to the state before starting the upgrade.  |
+| 2.2   | Next Button  | This button will be disabled by default until the repository checks returns success. When the user clicks on it, the user will be redirected to [create a, or connect to, a PostrGresDB](Upgrade67-Create-or-Connect-To-PostGresDB).  |
+| 3 | Status Section | This section shows the overall status and current step of the upgrade process. |
+| 3.1 | Status Item | All steps necessary to upgrade the cloud is displayed here. The current step is displayed to the user. No user interaction is possible. |
 
 ## Business Rules
 1. Upgrade Administration Server page can only be accessed by the Crowbar Administrator.
 6. "Upgrade Administration Server" button will be enabled at start and disabled when the Crowbar Administrator clicks on it.
 7. "Upgrade Administration Server" button will trigger the Upgrade of the administration sever.
-8. Once the Upgrade is completed, the user will be redirected to [Upgrade Database Configuration page](upgrade-database-configuration-page).
+8. Once the Upgrade is completed, the user will be redirected to [create a, or connect to, a PostrGresDB](Upgrade67-Create-or-Connect-To-PostGresDB).
 
 ## Acceptance Criteria
 ### AC.UPGRADE.ADMIN.UPGRADE.01
