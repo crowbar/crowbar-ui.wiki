@@ -5,7 +5,14 @@
 ## Annotations
 | # | Component | Description |
 | -------- | -------- | -------- |
-| 1.1.3   | Upgrade Admin Server button  | This button will be enabled by default. Once the user clicks on it, it will be disabled. A spinner will be displayed (see Annotation #1.1.4) if the action takes more than 2 seconds.  |
+| 1 |  |  |
+| 1.1 | "Finish Non-Disruptive Upgrade" button |  |
+| 1.2 | List of steps |  |
+| 1.2.1 | Current state of step |  |
+| 2 | Footer |  |
+| 2.1 | "Finish" button |  |
+| 3 | List of steps |  |
+| 3.1 | Step details |  |
 
 # Business Rules
 1. Upgrade Node page can only be accessed by the Crowbar Administrator.
