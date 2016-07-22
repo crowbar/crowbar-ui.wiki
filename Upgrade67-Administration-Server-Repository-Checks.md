@@ -1,2 +1,35 @@
-https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%203.png
-https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%203a.png
+## Wireframes
+### Admin Repo Checks Page - Pre Checks State
+![Administration Server Repository Checks Pre State](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%203.png)
+### Admin Repo Checks Page - Post Checks  State
+![Administration Server Repository Checks Post State](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%203a.png)
+
+### Annotations
+| # | Component | Description |
+| -------- | -------- | -------- |
+| 1   | Administration Server repository check section  | Administration Server repository checks container that inform the user what requirements needs to be met before moving forward with the upgrade process |
+| 1.1   | Administration Server repository item   | Name of the Preliminary check  |
+| 1.2   | Check Again button  | This button will be enabled by default. Once the user clicks on it, it will be disabled. A spinner will be displayed (see Annotation #1.1.4) if the action takes more than 2 seconds. The button will be enabled if any preliminary check failed.  |
+| 2   | Main Control Area  | This area contains the "Next" and "Cancel" buttons which control the main flow of the wizard.  |
+| 2.1   | Cancel Button  | This button is always enabled although styled differently than other buttons. It cancels the current process and returns the cloud to the state before starting the upgrade.  |
+| 2.2   | Next Button  | This button will be disabled by default until the repository checks returns success. When the user clicks on it, the user will be redirected to [Administration Server Repository Checks page](upgrade-admin-repos-checks-page).  |
+
+
+## Business Rules
+1. Upgrade Administration Server Repositories Checks page can only be accessed by the Crowbar Administrator.
+2. Crowbar Administrator must successfully run  administration server repositories checks.
+3.  Administration server repositories checks for the Upgrade flow consist on:
+    1. SP2 repositories are in place
+4. In case of  administration server repositories checks failure, the Crowbar Administrator will be notified
+5. In case of  administration server repositories checks failure, the Crowbar Administrator will be able to trigger a new check.
+6. "Check Again" button will be enabled at start and disabled when all administration server repositories checks pass successfully.
+7. "Next" button will be disabled at start, and until all administration server repositories checks pass successfully.
+8. "Next" button will redirect the user to [Upgrade Administration Server page](upgrade-admin-server).
+
+## Acceptance Criteria
+### AC.UPGRADE.ADMIN.REPOS.CHECK.01
+### AC.UPGRADE.ADMIN.REPOS.CHECK.02
+### AC.UPGRADE.ADMIN.REPOS.CHECK.03
+
+## User Stories
+- (A list of Trello cards to track the implementation of this page)
