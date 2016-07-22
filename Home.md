@@ -2,4 +2,4 @@
 
 ###List of Projects:
 
-[Upgrade67: Index](Upgrade67-Index)
+[Upgrade 6-7: Index](Index-Upgrade67)
