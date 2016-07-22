@@ -1,6 +1,6 @@
 # Wireframes
 ### Migrate OpenStack Database
-![](https://github.com/crowbar/crowbar-angular/raw/wiki-assets/upgrade67/upgrade_09_upgrade-openstack-database-migrate-01.jpg)
+![Migrate OpenStack Database](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%206.png)
 
 ## Annotations
 | # | Component | Description |
