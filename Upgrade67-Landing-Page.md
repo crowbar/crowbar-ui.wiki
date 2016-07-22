@@ -34,7 +34,7 @@
 ## Test Cases
 ### TC.UPGRADE.LANDING.01
 1. Given I am Crowbar Administrator
-2. And I have a Suse Cloud 6
+2. And I have a SUSE OpenStack Cloud 6
 3. And I have all maintenance updates installed
 4. And I have a healthy High Availability module
 5. And I have a healthy network on Crowbar
