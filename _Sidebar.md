@@ -1,4 +1,4 @@
-## Table of Contents:
+# Upgrade 6 to 7 Index:
 1. [Landing Page](Upgrade67-Landing-Page)
 1. [Backup Administration Server](Upgrade67-Backup-Administration-Server)
 1. [Administration Server Repository Checks](Upgrade67-Administration-Server-Repository-Checks)
