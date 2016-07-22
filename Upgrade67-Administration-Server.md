@@ -1,6 +1,6 @@
 ## Wireframes
 ### Upgrade Admin Server
-![upgrade-admin-server-01](/uploads/b06c44cecfe4234df7a6d6652cb67be3/upgrade_06_upgrade-admin-server-01.jpg)
+![Upgrade Administration Server](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%204.png)
 
 ### Annotations
 | # | Component | Description |
