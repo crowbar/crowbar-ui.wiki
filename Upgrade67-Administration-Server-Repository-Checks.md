@@ -1,18 +1,18 @@
 ## Wireframes
-### Admin Repo Checks Page - Pre Checks State
+### Admin Repository Checks Page - Pre Checks State
 ![Administration Server Repository Checks Pre State](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%203.png)
-### Admin Repo Checks Page - Post Checks  State
+### Admin Repository Checks Page - Post Checks  State
 ![Administration Server Repository Checks Post State](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%203a.png)
 
 ### Annotations
 | # | Component | Description |
 | -------- | -------- | -------- |
 | 1   | Administration Server repository check section  | Administration Server repository checks container that inform the user what requirements needs to be met before moving forward with the upgrade process |
-| 1.1   | Administration Server repository item   | Name of the Preliminary check  |
+| 1.1   | Administration Server repository item   | Name of the preliminary check and it's status  |
 | 1.2   | Check Again button  | This button will be enabled by default. Once the user clicks on it, it will be disabled. A spinner will be displayed (see Annotation #1.1.4) if the action takes more than 2 seconds. The button will be enabled if any preliminary check failed.  |
 | 2   | Main Control Area  | This area contains the "Next" and "Cancel" buttons which control the main flow of the wizard.  |
 | 2.1   | Cancel Button  | This button is always enabled although styled differently than other buttons. It cancels the current process and returns the cloud to the state before starting the upgrade.  |
-| 2.2   | Next Button  | This button will be disabled by default until the repository checks returns success. When the user clicks on it, the user will be redirected to [Upgrade the Administration Server](Upgrade67-Administration-Server).  |
+| 2.2   | Next Button  | This button will be disabled by default until the repository checks return success. When the user clicks on it, the user will be redirected to [Upgrade the Administration Server](Upgrade67-Administration-Server).  |
 | 3 | Status Section | This section shows the overall status and current step of the upgrade process. |
 | 3.1 | Status Item | All steps necessary to upgrade the cloud is displayed here. The current step is displayed to the user. No user interaction is possible. |
 
