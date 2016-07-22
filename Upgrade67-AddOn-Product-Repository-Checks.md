@@ -7,9 +7,9 @@
 ### Annotations
 | # | Component | Description |
 | -------- | -------- | -------- |
-| 1   | Add-On Product Repositories check section  | Add-On Product Repository checks container that inform the user what requirements needs to be met before moving forward with the upgrade process |
-| 1.1   | Add-On Product Repository item   | Name of the Preliminary check and it's status  |
-| 1.2   | Check Again button  | This button will be enabled by default. Once the user clicks on it, it will be disabled. A spinner will be displayed (see Annotation #1.1.4) if the action takes more than 2 seconds. The button will be enabled if any preliminary check failed.  |
+| 1   | Add-On Product Repositories Check Section  | Add-On Product Repository informs the user which requirements need to be met before moving forward with the upgrade process |
+| 1.1   | Add-On Product Repository Item   | Name of the Add-On Product Repository Item and it's status  |
+| 1.2   | Check Again button  | This button will be enabled by default. Once the user clicks on it, it will be disabled. A spinner will be displayed if the action takes more than 2 seconds. The button will be enabled if any Add-On Product Repository Item fails.  |
 | 2   | Main Control Area  | This area contains the "Next" button which controls the main flow of the wizard.  |
 | 2.1   | Next Button  | This button will be disabled by default until the repository checks returns success. When the user clicks on it, the user will be redirected to [Migrate Nodes and Finish Upgrade](Upgrade67-Nodes).  |
 | 3 | Status Section | This section shows the overall status and current step of the upgrade process. |
