@@ -51,9 +51,9 @@
 14.  Validation errors will be notified to the Crowbar Administrator after he clicks on the "Next" button and whenever a form field doesn't meet all specified restrictions.
 15.  Backend problems will be notified to the Crowbar Administrator after he clicks on the "Next" button. 
 
-## Acceptance Criteria
-### AC.UPGRADE.DATABASE.NEW.01
-### AC.UPGRADE.DATABASE.EXISTING.01
+## Test Cases
+### TC.UPGRADE.DATABASE.NEW.01
+### TC.UPGRADE.DATABASE.EXISTING.01
 
 ## User Stories
 - (A list of Trello cards to track the implementation of this page)
