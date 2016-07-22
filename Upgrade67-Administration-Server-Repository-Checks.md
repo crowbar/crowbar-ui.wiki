@@ -24,7 +24,7 @@
 5. In case of  administration server repositories checks failure, the Crowbar Administrator will be able to trigger a new check.
 6. "Check Again" button will be enabled at start and disabled when all administration server repositories checks pass successfully.
 7. "Next" button will be disabled at start, and until all administration server repositories checks pass successfully.
-8. "Next" button will redirect the user to [Upgrade Administration Server page](upgrade-admin-server).
+8. "Next" button will redirect the user to [Upgrade Administration Server page](Upgrade67-Administration-Server).
 
 ## Acceptance Criteria
 ### AC.UPGRADE.ADMIN.REPOS.CHECK.01
