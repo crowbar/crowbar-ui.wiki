@@ -2,7 +2,10 @@
 
 ## Table of Contents:
 1. [Landing Page](UpgradeLandingPage)
-2. [Backup Administration Server](UpgradeBackupAdministrationServer)
-3. [Administration Server Repository Checks](UpgradeAdministrationServerRepositoryChecks)
-3. [Upgrade Administration Server](UpgradeAdministrationServer)
-4. [Create or Connect to PostGresDB](UpgradeCreateorConnectToPostGresDB)
+1. [Backup Administration Server](UpgradeBackupAdministrationServer)
+1. [Administration Server Repository Checks](UpgradeAdministrationServerRepositoryChecks)
+1. [Upgrade Administration Server](UpgradeAdministrationServer)
+1. [Create or Connect to PostGresDB](UpgradeCreateorConnectToPostGresDB)
+1. [Add-On Product Repository Checks](UpgradeAddOnProductRepositoryChecks)
+1. [Migrate OpenStack DB](UpgradeMigrateOpenStackDB)
+1. [Upgrade Nodes](UpgradeNodes)
