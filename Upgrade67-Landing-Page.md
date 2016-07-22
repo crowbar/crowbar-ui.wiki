@@ -30,8 +30,8 @@
     2. The user will be informed of the error in a flash message. 
     3. The "Begin Upgrade" button will stay enabled and the user may start the process again.
 
-## Acceptance Criteria
-### AC.UPGRADE.LANDING.01
+## Test Cases
+### TC.UPGRADE.LANDING.01
 1. Given I am Crowbar Administrator
 2. And I have a Suse Cloud 6
 3. And I have all maintenance updates installed
@@ -44,8 +44,8 @@
 9. Then I will not see error messages
 10. And I will see Begin Upgrade button enabled
 
-### AC.UPGRADE.LANDING.02
-### AC.UPGRADE.LANDING.03
+### TC.UPGRADE.LANDING.02
+### TC.UPGRADE.LANDING.03
 
 ## User Stories
 - (A list of Trello cards to track the implementation of this page)
