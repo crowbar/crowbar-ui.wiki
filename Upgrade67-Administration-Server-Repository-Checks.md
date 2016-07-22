@@ -14,7 +14,7 @@
 | 2.1   | Cancel Button  | This button is always enabled although styled differently than other buttons. It cancels the current process and returns the cloud to the state before starting the upgrade.  |
 | 2.2   | Next Button  | This button will be disabled by default until the repository checks return success. When the user clicks on it, the user will be redirected to [Upgrade the Administration Server](Upgrade67-Administration-Server).  |
 | 3 | Status Section | This section shows the overall status and current step of the upgrade process. |
-| 3.1 | Status Item | All steps necessary to upgrade the cloud is displayed here. The current step is displayed to the user. No user interaction is possible. |
+| 3.1 | Status Item | All steps necessary to upgrade the cloud are displayed here. The current step is displayed to the user. No user interaction is possible. |
 
 ## Business Rules
 1. Upgrade Administration Server Repositories Checks page can only be accessed by the Crowbar Administrator.
