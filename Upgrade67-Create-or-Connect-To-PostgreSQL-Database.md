@@ -2,9 +2,9 @@
 
 ## Wireframes
 ### Upgrade Database Configuration - Create Database
-![Create a Postgres DB](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%205.png)
+![Create a PostgreSQL Database](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%205.png)
 ### Upgrade Database Configuration - Connect to Database
-![Connect to a Postgres DB](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%205a.png)
+![Connect to a PostgreSQL Database](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%205a.png)
 
 ### Annotations
 | # | Component | Description |
