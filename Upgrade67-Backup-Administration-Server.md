@@ -4,7 +4,7 @@
 
 ### Annotations
 | # | Component | Description |
-| -------- | -------- | -------- |
+| --- | -------- | -------- |
 | 1   | Backup section  | This area contains information about the backup and the button to initiate it.  |
 | 1.1   | Create Backup button  | This button will be always enabled. When the user clicks on it a database backup will be created. A spinner will be displayed (see Annotation #1.1.4) if the action takes more than 2 seconds.  |
 | 2   | Main Control Area  | This area contains the "Next" and "Cancel" buttons which control the main flow of the wizard.  |
