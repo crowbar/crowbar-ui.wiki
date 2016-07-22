@@ -1,3 +1,3 @@
 ##List of Projects:
 
-[Upgrade 6-7](Index-Upgrade67)
+[Upgrade 6 to 7](Index-Upgrade67)
