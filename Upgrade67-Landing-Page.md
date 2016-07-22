@@ -7,7 +7,7 @@
 ## Annotations
 | # | Component | Description |
 | --- | -------- | -------- |
-| 0 | Introduction Section | Introduces the upgrade process. Includes a list of requirements to be met in order to pass the preliminary checks. |
+| 0 | Introduction Section | Introduces the upgrade process. Includes a list of requirements to be met in order to pass the preliminary checks and a warning that any manual changes to the cloud could lead to cloud, workload or data loss. |
 | 1   | Preliminary Check Section  | Contains a status list of the preliminary checks, and a "Check" button |
 | 1.1   | Preliminary Check Item   | Name of the Preliminary Check and it status.  |
 | 1.2   | Check Button  | Enabled by default, once the user clicks this button, it will be disabled and a spinner will be displayed if the action takes more than 2 seconds. This button will be re-enabled if any preliminary check failed.  |
