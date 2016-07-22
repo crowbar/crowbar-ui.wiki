@@ -7,10 +7,10 @@
 ## Annotations
 | # | Component | Description |
 | --- | -------- | -------- |
-| 1   | Preliminary Check Section  | Preliminary Checks container that inform the user what requirements needs to be met before moving forward with the upgrade process |
-| 1.1   | Preliminary Check Item   | Name of the Preliminary check and it status  |
-| 1.2   | Check Again Button  | This button will be enabled by default. Once the user clicks on it, it will be disabled. A spinner will be displayed if the action takes more than 2 seconds. The button will be enabled if any preliminary check failed.  |
-| 2   | Begin Upgrade Button   | This button will be enabled when the preliminary checks all return success. When the user clicks this button, the upgrade wizard will be displayed  |
+| 1   | Preliminary Check Section  | Contains information for the user about which requirements needs to be met before moving forward with the upgrade process, a status list of preliminary checks, and a "Check" button |
+| 1.1   | Preliminary Check Item   | Name of the Preliminary Check and it status.  |
+| 1.2   | Check Button  | Enabled by default, once the user clicks this button, it will be disabled and a spinner will be displayed if the action takes more than 2 seconds. This button will be re-enabled if any preliminary check failed.  |
+| 2   | Begin Upgrade Button   | This button will be enabled when the preliminary checks all return success. When the user clicks this button, the [first step](Upgrade67-Backup-Administration-Server) of the upgrade wizard will be displayed.  |
 
 ## Business Rules
 1. Upgrade process flow can only be accessed by the Crowbar Administrator.
