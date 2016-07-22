@@ -8,15 +8,15 @@
 | # | Component | Description |
 | --- | -------- | -------- |
 | 1   | Preliminary Check Section  | Preliminary Checks container that inform the user what requirements needs to be met before moving forward with the upgrade process |
-| 1.1   | Preliminary Check Item   | Name of the Preliminary check  |
+| 1.1   | Preliminary Check Item   | Name of the Preliminary check and it status  |
 | 1.2   | Check Again Button  | This button will be enabled by default. Once the user clicks on it, it will be disabled. A spinner will be displayed (see Annotation #1.1.4) if the action takes more than 2 seconds. The button will be enabled if any preliminary check failed.  |
 | 2   | Begin Upgrade Button   | This button will be enabled when the preliminary checks all return success. When the user clicks this button, the upgrade wizard will be displayed  |
 
 ## Business Rules
 1. Upgrade process flow can only be accessed by the Crowbar Administrator.
 2. Crowbar Administrator must successfully run preliminary checks.
-3. Preliminary checks for the Upgrade flow consist on:
-    1. All maintenance updates available has been successfully installed.
+3. Preliminary checks for the Upgrade flow consist of:
+    1. All maintenance updates available have been successfully installed.
     2. Crowbar sanity network checks (6 different network checks)
     3. If High Availability module is available, its health check pass
     4. There is a free node as large as the largest running node
