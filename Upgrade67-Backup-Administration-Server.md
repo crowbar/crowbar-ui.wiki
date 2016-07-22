@@ -17,10 +17,10 @@
 
 ## Business Rules
 
-## Acceptance Criteria
-### AC.UPGRADE.LANDING.01
-### AC.UPGRADE.LANDING.02
-### AC.UPGRADE.LANDING.03
+## Test Cases
+### TC.UPGRADE.LANDING.01
+### TC.UPGRADE.LANDING.02
+### TC.UPGRADE.LANDING.03
 
 ## User Stories
 - (A list of Trello cards to track the implementation of this page)
