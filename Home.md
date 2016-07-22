@@ -2,4 +2,4 @@
 
 ###List of Projects:
 
-[Upgrade 6-7: Index](Index-Upgrade67)
+[Upgrade Cloud 6-7](Index-Upgrade67)
