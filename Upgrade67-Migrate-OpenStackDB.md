@@ -20,8 +20,8 @@
 7. Crowbar Administrator will be redirected to [Upgrade Nodes page](Upgrade67-Nodes) when click on "Next" button.
 8. Crowbar Administrator will be notified of any error during occurring during the OpenStack Database Migration process. 
 
-# Acceptance Criteria
-## AC.UPGRADE.DATABASE.MIGRATION.01
+# Test Cases
+## TC.UPGRADE.DATABASE.MIGRATION.01
 
 # User Stories
 - (A list of Trello cards to track the implementation of this page)
