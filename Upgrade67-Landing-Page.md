@@ -21,8 +21,8 @@
     2. Crowbar sanity network checks (6 different network checks)
     3. If High Availability module is available, its health check pass
     4. There is a free node as large as the largest running node
-4. In case of pre-checks failure, the Crowbar Administrator will be notified
-5. In case of pre-checks failure, the Crowbar Administrator will be able to trigger a new check.
+4. In case of preliminary checks failure, the Crowbar Administrator will be notified
+5. In case of preliminary checks failure, the Crowbar Administrator will be able to trigger a new check.
 6. "Check Again" button will be enabled at start and disabled when all preliminary checks are successful.
 7. "Begin Upgrade" button will be disabled until all preliminary checks are successful.
 8. "Begin Upgrade" button will redirect the user to [Backup the Administration Server](Upgrade67-Backup-Administration-Server).
