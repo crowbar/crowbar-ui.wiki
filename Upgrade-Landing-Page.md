@@ -1,6 +1,6 @@
 # Wireframes
 ### Landing Page - Pre checks
-![step_1](/uploads/dd30d0970ee45bc040d7637e6f29e3f4/step_1.png)
+![](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%201.png)
 ### Landing Page - After Checks
 ![step_1a](/uploads/3d388b23af5cac363e7ae7dc5fd1c5fa/step_1a.png)
 
