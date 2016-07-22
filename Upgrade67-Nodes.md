@@ -1,8 +1,8 @@
-# Wireframes
+## Wireframes
 ### Upgrade Nodes
 ![Upgrade Nodes](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%208.png)
 
-## Annotations
+### Annotations
 | # | Component | Description |
 | -------- | -------- | -------- |
 | 1 | Upgrade Node Section | The section allows a user to begin upgrading control and computer nodes as well as re-applying all barclamps automatically. |
@@ -14,7 +14,7 @@
 | 3 | Status Section | This section shows the overall status and current step of the upgrade process. |
 | 3.1 | Status Item | All steps necessary to upgrade the cloud is displayed here. The current step is displayed to the user. No user interaction is possible. |
 
-# Business Rules
+## Business Rules
 1. Upgrade Node page can only be accessed by the Crowbar Administrator.
 1. The Crowbar Administrator is able to see the current step he's on of the Upgrade Flow
 1. "Finish Non-Disruptive Upgrade" button is enabled default.
@@ -28,9 +28,9 @@
 1. Crowbar Administrator will be redirected to Crowbar Dashboard page when click on "Finish" button.
 1. Crowbar Administrator will be notified of any error during occurring during the Final Upgrade Process.
 
-# Acceptance Criteria
-## AC.UPGRADE.NODES.SUCCESS.01
-## AC.UPGRADE.NODES.ERROR.01
+## Test Cases
+### TC.UPGRADE.NODES.SUCCESS.01
+### TC.UPGRADE.NODES.ERROR.01
 
-# User Stories
+## User Stories
 - (A list of Trello cards to track the implementation of this page)
