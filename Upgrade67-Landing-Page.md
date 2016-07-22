@@ -24,7 +24,7 @@
 4. In case of pre-checks failure, the Crowbar Administrator will be notified
 5. In case of pre-checks failure, the Crowbar Administrator will be able to trigger a new check.
 6. "Check Again" button will be enabled at start and disabled when all pre-checks pass successfully.
-7. "Begin Upgrade" button will be disabled at start, and until all preliminary checks pass successfully.
+7. "Begin Upgrade" button will be disabled until all preliminary checks pass successfully.
 8. "Begin Upgrade" button will redirect the user to [Backup the Administration Server](Upgrade67-Backup-Administration-Server).
 9. If any error occurs when setting the upgrade node-state after the user clicks on the "Begin Upgrade" button:
     1. The upgrade nodes-state will be unset.
