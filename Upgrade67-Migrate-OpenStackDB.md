@@ -8,12 +8,12 @@
 | -------- | -------- | -------- |
 | 1 | Migrating OpenStack DB Section | This section explains that services will be stopped and that the database will be migrated when the user clicks on the button. |
 | 1.1   | Migrate OpenStack Database Button  | This button will be enabled by default. Once the user clicks on it, it will be disabled. A spinner will be displayed if the action takes more than 2 seconds. The button will be enabled if any preliminary check failed. |
-| 1.2   | Migration Status Item | This is a status list of the migration. |
+| 1.2   | Migration Status Item List | This is a status list of the migration. |
 | 2   | Main Control Area | This area contains the "Next" and "Cancel" buttons which control the main flow of the wizard.  |
 | 2.1   | Cancel Button  | This button is always enabled although styled differently than other buttons. It cancels the current process and returns the cloud to the state before starting the upgrade.  |
 | 2.2   | Next Button  | This button will be disabled by default until a backup is created. When the user clicks on it, the user will be redirected to [Migrate OpenStack Database page](Upgrade67-Migrate-OpenStackDB) |
 | 3 | Status Section | This section shows the overall status and current step of the upgrade process. |
-| 3.1 | Status Item | All steps necessary to upgrade the cloud is displayed here. The current step is displayed to the user. No user interaction is possible.
+| 3.1 | Status Item | All steps necessary to upgrade the cloud are displayed here. The current step is displayed to the user. No user interaction is possible.
 
 ## Business Rules
 1. Migrate OpenStack Database page can only be accessed by the Crowbar Administrator.
