@@ -6,7 +6,7 @@
 | # | Component | Description |
 | --- | -------- | -------- |
 | 1   | Backup Section  | This section contains information about the backup and the button to initiate it.  |
-| 1.1   | Create Backup button  | This button will be always enabled. When the user clicks on it a database backup will be created. A spinner will be displayed if the action takes more than 2 seconds.  |
+| 1.1   | Create Backup button  | This button is always enabled. When the user clicks on it a database backup will be created. A spinner will be displayed if the action takes more than 2 seconds.  |
 | 2   | Main Control Section  | This section contains the "Next" and "Cancel" buttons which control the main flow of the wizard.  |
 | 2.1   | Cancel Button  | This button is always enabled although styled differently than other buttons. It cancels the current process and returns the cloud to the state before starting the upgrade.  |
 | 2.2   | Next Button  | This button will be disabled by default until a backup is created. This button redirects the user to [Administration Server Repository Checks Page](Upgrade67-Administration-Server-Repository-Checks).  |
