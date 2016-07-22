@@ -9,7 +9,13 @@
 ### Annotations
 | # | Component | Description |
 | -------- | -------- | -------- |
-| 1.1.3   | Upgrade Admin Server button  | This button will be enabled by default. Once the user clicks on it, it will be disabled. A spinner will be displayed (see Annotation #1.1.4) if the action takes more than 2 seconds.  |
+| 1 | Database Configuration Section
+| 1.1   | XX  | XXX  |
+| 2   | Main Control Area  | This area contains the "Next" and "Cancel" buttons which control the main flow of the wizard.  |
+| 2.1   | Cancel Button  | This button is always enabled although styled differently than other buttons. It cancels the current process and returns the cloud to the state before starting the upgrade.  |
+| 2.2   | Next Button  | This button will be disabled by default until a backup is created. When the user clicks on it, the user will be redirected to [Migrate OpenStack Database page](Upgrade67-Migrate-OpenStackDB) |
+| 3 | Status Section | This section shows the overall status and current step of the upgrade process. |
+| 3.1 | Status Item | All steps necessary to upgrade the cloud is displayed here. The current step is displayed to the user. No user interaction is possible.
 
 ## Business Rules
 1. Upgrade Database Configuration page can only be accessed by the Crowbar Administrator.
@@ -40,7 +46,7 @@
 10. "Next" button is disabled by default and enabled once all form fields meets their specified requirements and restrictions.
 11. "Next" button will trigger the Database creation if "Create a new Postgres DB" button is selected.
 12. "Next" button will trigger the Database connection if "Connect to an existing Postgres DB" button is selected.
-13. Once the Database connection or creation is completed, the user will be redirected to [Migrate OpenStack Database page](upgrade-migrate-openstack-database-page).
+13. Once the Database connection or creation is completed, the user will be redirected to [Migrate OpenStack Database page](Upgrade67-Migrate-OpenStackDB).
 14.  Validation errors will be notified to the Crowbar Administrator after he clicks on the "Next" button and whenever a form field doesn't meet all specified restrictions.
 15.  Backend problems will be notified to the Crowbar Administrator after he clicks on the "Next" button. 
 
