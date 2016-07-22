@@ -19,8 +19,8 @@
 7. "Upgrade Administration Server" button will trigger the Upgrade of the administration sever.
 8. Once the Upgrade is completed, the user will be redirected to [create a, or connect to, a PostrGresDB](Upgrade67-Create-or-Connect-To-PostGresDB).
 
-## Acceptance Criteria
-### AC.UPGRADE.ADMIN.UPGRADE.01
+## Test Cases
+### TC.UPGRADE.ADMIN.UPGRADE.01
 
 ## User Stories
 - (A list of Trello cards to track the implementation of this page)
