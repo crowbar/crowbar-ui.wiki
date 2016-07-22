@@ -1,5 +1,5 @@
 ## Wireframes
-### Backup Administrator Server Page
+### Backup Administration Server Page
 ![Backup Administration Server](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%202.png)
 
 ### Annotations
