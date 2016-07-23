@@ -18,9 +18,9 @@
 ## Business Rules
 
 ## Test Cases
-### TC.UPGRADE.ADMINBACKUP.01
-### TC.UPGRADE.ADMINBACKUP.02
-### TC.UPGRADE.ADMINBACKUP.03
+### TC.UPGRADE.ADMIN.BACKUP.01
+### TC.UPGRADE.ADMIN.BACKUP.02
+### TC.UPGRADE.ADMIN.BACKUP.03
 
 ## User Stories
 - (A list of Trello cards to track the implementation of this page)
