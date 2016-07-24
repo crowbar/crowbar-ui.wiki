@@ -11,7 +11,7 @@
 | 1.1   | Add-On Product Repository Item   | Name of the Add-On Product Repository Item and Status  |
 | 1.2   | Check Again button  | This button will be enabled by default. Once the user clicks on it, it will be disabled. A spinner will be displayed if the action takes more than 2 seconds. The button will be enabled if any Add-On Product Repository Item fails.  |
 | 2   | Main Control Area  | This area contains the "Next" button which controls the main flow of the wizard.  |
-| 2.1   | Next Button  | This button will be disabled by default until the repository checks returns success. When the user clicks on it, the user will be redirected to [Migrate Nodes and Finish Upgrade](Upgrade67-Nodes).  |
+| 2.1   | Next Button  | This button will be disabled by default until the repository checks return success. When the user clicks on it, the user will be redirected to [Migrate Nodes and Finish Upgrade](Upgrade67-Nodes).  |
 | 3 | Status Section | This section shows the overall status and current step of the upgrade process. |
 | 3.1 | Status Item | All steps necessary to upgrade the cloud is displayed here. The current step is displayed to the user. No user interaction is possible. |
 
