@@ -19,7 +19,7 @@
 1. Crowbar Administrator successfully downloads a backup created when clicking on "Download Backup" button.
   1. Upon clicking, the system will create a uniquely named g-zipped tar file containing the backup of the administration server configuration files.
   2. This file will be downloaded in the browser directly
-  3. This action may be initiated multiple times
+  3. The "Download Backup" button remains enabled as this action may be initiated multiple times
   4. The "Next" button will be disabled on page load but enabled once the backup has been successfully downloaded at least once.
 
 ## Test Cases
