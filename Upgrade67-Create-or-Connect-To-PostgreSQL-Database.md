@@ -14,9 +14,10 @@
 | 1 | Database Configuration Section | This section contains allows for either the creation of a new database or to connect to an existing database. |
 | 1.1   | Create or Connect Tabs  | Offers options to "Create Database" or "Connect to Existing Database"  |
 | 1.2   | Database creation or connection input fields  | Collects the data necessary to either create a database or connect to one.   |
+| 1.3 | Test Connection Button | This button initiates a test connection to the database with the information provided by the user. This button is enabled on page load and only disabled when the test is running. If the test takes more than 2 seconds a spinner is shown. Once the test is successfully run the "Next" button will be enabled |
 | 2   | Main Control Area  | This area contains the "Next" and "Cancel" buttons which control the main flow of the wizard.  |
 | 2.1   | Cancel Button  | This button is always enabled although styled differently than other buttons. It cancels the current process and returns the cloud to the state before starting the upgrade.  |
-| 2.2   | Next Button  | This button will be disabled by default until a backup is created. When the user clicks on it, the user will be redirected to [Migrate OpenStack Database page](Upgrade67-Migrate-OpenStackDB) |
+| 2.2   | Next Button  | This button will be disabled by default until the connection has been tested and returns success. When the user clicks on it, the user will be redirected to [Migrate OpenStack Database page](Upgrade67-Migrate-OpenStackDB) |
 | 3 | Status Section | This section shows the overall status and current step of the upgrade process. |
 | 3.1 | Status Item | All steps necessary to upgrade the cloud is displayed here. The current step is displayed to the user. No user interaction is possible.
 
