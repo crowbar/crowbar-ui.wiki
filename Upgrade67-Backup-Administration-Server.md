@@ -6,7 +6,7 @@
 | # | Component | Description |
 | --- | -------- | -------- |
 | 1   | Backup Section  | This section contains information about the backup and the button to initiate it.  |
-| 1.1   | Create Backup button  | This button is always enabled. When the user clicks on it a database backup will be created with a unique name. A spinner will be displayed if the action takes more than 2 seconds.  |
+| 1.1   | Download Backup button  | This button is always enabled. When the user clicks on it a database backup will be created with a unique name. A spinner will be displayed if the action takes more than 2 seconds.  |
 | 2   | Main Control Section  | This section contains the "Next" and "Cancel" buttons which control the main flow of the wizard.  |
 | 2.1   | Cancel Button  | This button is always enabled although styled differently than other buttons. It cancels the current process and returns the cloud to the state before starting the upgrade.  |
 | 2.2   | Next Button  | This button will be disabled by default until a backup is created. This button redirects the user to [Administration Server Repository Checks Page](Upgrade67-Administration-Server-Repository-Checks).  |
@@ -16,6 +16,11 @@
 
 
 ## Business Rules
+1. Crowbar Administrator successfully downloads a backup created when clicking on "Download Backup" button.
+  1. Upon clicking, the system will create a uniquely named g-zipped tar file containing the backup of the administration server configuration files.
+  2. This file will be downloaded in the browser directly
+  3. This action may be initiated multiple times
+  4. The "Next" button will be disabled on page load but enabled once the backup has been successfully downloaded at least once.
 
 ## Test Cases
 ### TC.UPGRADE.ADMIN.BACKUP.01
