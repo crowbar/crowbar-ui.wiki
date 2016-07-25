@@ -1,5 +1,7 @@
 ## Wireframes
 ### Admin Repository Checks Page - Post Checks State - Cancel Upgrade
+![Admin Repository Checks Page - Post Checks State - Cancel Confirmation](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%204a.png)
+### Admin Repository Checks Page - Post Checks State - Cancel Upgrade
 ![Admin Repository Checks Page - Post Checks State - Cancel Upgrade](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%203b.png)
 
 ### Annotations
