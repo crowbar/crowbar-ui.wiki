@@ -15,21 +15,23 @@
 
 ## Business Rules
 1. Upgrade process flow can only be accessed by the Crowbar Administrator.
-2. Crowbar Administrator must successfully run preliminary checks.
-3. Preliminary checks for the Upgrade flow consist of:
-    1. All maintenance updates available have been successfully installed.
-    2. Crowbar sanity network checks (6 different network checks)
-    3. If High Availability module is available, its health check pass
-    4. There is a free node as large as the largest running node
-4. In case of preliminary checks failure, the Crowbar Administrator will be notified
-5. In case of preliminary checks failure, the Crowbar Administrator will be able to trigger a new check.
-6. "Check Again" button will be enabled at start and disabled when all preliminary checks are successful.
-7. "Begin Upgrade" button will be disabled until all preliminary checks are successful.
-8. "Begin Upgrade" button will redirect the user to [Backup the Administration Server](Upgrade67-Backup-Administration-Server).
-9. If any error occurs when setting the upgrade node-state after the user clicks on the "Begin Upgrade" button:
-    1. The upgrade nodes-state will be unset.
-    2. The user will be informed of the error in a flash message. 
-    3. The "Begin Upgrade" button will stay enabled and the user may start the process again.
+1. Crowbar Administrator must successfully run preliminary checks.
+1. Preliminary checks for the Upgrade flow consist of:
+  1. All maintenance updates available have been successfully installed.
+  1. Crowbar sanity network checks (6 different network checks)
+  1. If High Availability module is available, its health check pass
+  1. There is a free node as large as the largest running node
+1. "Check" button is enabled by default.
+1. "Check" button is disabled when all preliminary checks are successful.
+1. "Begin Upgrade" button is disabled until all preliminary checks are successful.
+1. "Begin Upgrade" button changes the status of the nodes to "upgrade".
+1. When clicked, "Begin Upgrade" button redirects the user to [Backup the Administration Server page](Upgrade67-Backup-Administration-Server).
+1. In case of preliminary checks failure, the Crowbar Administrator is notified
+1. In case of preliminary checks failure, the Crowbar Administrator is able to trigger a new check.
+1. In case of failure when setting the upgrade node-state button:
+  1. The upgrade nodes-state is reverted.
+  1. The user is notified. 
+  1. The Crowbar Administrator remains on the current Landing page.
 
 ## Test Cases
 ### TC.UPGRADE.LANDING.01
