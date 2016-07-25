@@ -27,6 +27,9 @@
 6. "Check Again" button will be enabled at start and disabled when all administration server repositories checks pass successfully.
 7. "Next" button will be disabled at start, and until all administration server repositories checks pass successfully.
 8. "Next" button will redirect the user to [Upgrade Administration Server page](Upgrade67-Administration-Server).
+9. The "Cancel Upgrade" button is always enabled. Upon click repository checks will be run
+  1. If any check returns failure, the page redirects to [Cancel Upgrade after Repositories changed](Upgrade67-Cancel-Upgrade-after-Repositories). 
+  1. If all checks return success the page redirects to [Cancel Upgrade before Repositories changed](Upgrade67-Cancel-Upgrade-before-Repositories).
 
 ## Test Cases
 ### TC.UPGRADE.ADMIN.REPOS.CHECK.01
