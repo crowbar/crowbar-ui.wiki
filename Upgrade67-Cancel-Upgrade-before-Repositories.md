@@ -14,8 +14,10 @@
 | 4.2 | No, return to Upgrade Button | Clicking this button returns the user to the previous step at exactly the same state as before. |
 
 ## Business Rules
+1. Backup Administrator Server page can only be accessed by the Crowbar Administrator.
 1. Crowbar Administrator must click on "Yes, cancel Upgrade" button to confirm cancellation.
-1. "Yes, cancel Upgrade" button will redirect the user to the crowbar dashboard. The cloud will be returned to the state of SLES 12 SP2 with Cloud 6 and the latest updates.
+1. "Yes, cancel Upgrade" button redirects to the crowbar dashboard. 
+1. "Yes, Cancel Upgrade" resets the state of the nodes on the admin server.
 1. If the Crowbar Administrator clicks on "No, continue Upgrade" the page will redirect to the previous step. The cloud and app will be in the same state as before clicking "Cancel Upgrade".
 
 
