@@ -13,6 +13,9 @@
 | 2   | Main Control Area  | This area contains the "Return to SUSE OpenStack Cloud 6" button.  |
 | 2.1   | Return to SUSE OpenStack Cloud 6" Button  | This button will be disabled by default until the repository checks return success. When the user clicks on this button the page will redirect to the crowbar dashboard.  |
 | 3 | Status Section | When cancelling the upgrade process the Status Section is only slightly visible as cancelling it out of scope of the upgrade. |
+| 4 | Confirm Cancellation Modal | When shown, this modal is the only interactive element on the page. It contains information about cancelling the upgrade. The user must select one of the two buttons to proceed. |
+| 4.1 | Yes, cancel Upgrade Button | Clicking this button should return the cloud to it's previous state and redirect the page to the crowbar dashboard. |
+| 4.2 | No, return to Upgrade Button | Clicking this button returns the user to the previous step at exactly the same state as before. |
 
 
 ## Business Rules
