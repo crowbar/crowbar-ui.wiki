@@ -21,7 +21,9 @@
   2. This file will be downloaded in the browser directly
   3. The "Create & Download Backup" button remains enabled as this action may be initiated multiple times
   4. The "Next" button will be disabled on page load but enabled once the backup has been successfully downloaded at least once.
-2. If the user clicks on the "Cancel Upgrade" button the current process should be stopped and the page should be redirected to [Cancel Confirmation Page](Upgrade67-Cancel-Upgrade-before-Repositories) .
+2. Crowbar Administrator clicks on the "Cancel Upgrade" button.
+  1. Stop current process
+  2. Page redirects to the [Cancel Confirmation Page](Upgrade67-Cancel-Upgrade-before-Repositories) .
 
 ## Test Cases
 ### TC.UPGRADE.ADMIN.BACKUP.01
