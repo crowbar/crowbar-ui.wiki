@@ -1,11 +1,13 @@
 # Upgrade 6 to 7 IA:
 1. [Landing Page](Upgrade67-Landing-Page)
-1. [Backup Administration Server](Upgrade67-Backup-Administration-Server)
-  1. [Cancel Upgrade before Repositories](https://github.com/crowbar/crowbar-angular/wiki/Upgrade67-Cancel-Upgrade-before-Repositories)
+1. [Backup Administration Server](Upgrade67-Backup-Administration-Server) 
 1. [Administration Server Repository Checks](Upgrade67-Administration-Server-Repository-Checks)
-  1. [Cancel Upgrade after Repositories](https://github.com/crowbar/crowbar-angular/wiki/Upgrade67-Cancel-Upgrade-after-Repositories)
 1. [Upgrade Administration Server](Upgrade67-Administration-Server)
 1. [Create or Connect to PostgreSQL Database](Upgrade67-Create-or-Connect-To-PostgreSQL-Database)
 1. [Migrate OpenStack DB](Upgrade67-Migrate-OpenStackDB)
 1. [Add-On Product Repository Checks](Upgrade67-AddOn-Product-Repository-Checks)
 1. [Upgrade Nodes](Upgrade67-Nodes)
+
+### Cancel Upgrade
+1. [Cancel Upgrade after Repositories](https://github.com/crowbar/crowbar-angular/wiki/Upgrade67-Cancel-Upgrade-after-Repositories)
+1. [Cancel Upgrade before Repositories](https://github.com/crowbar/crowbar-angular/wiki/Upgrade67-Cancel-Upgrade-before-Repositories)
