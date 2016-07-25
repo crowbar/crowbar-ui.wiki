@@ -12,7 +12,7 @@
 | 1.1   | Administration Server Repository Item   | Name of the Administration Server Repository Item and Status.  |
 | 1.2   | Check Again Button  | This button will be enabled by default. Once the user clicks on it, it will be disabled. A spinner will be displayed if the action takes more than 2 seconds. When the action is finished the spinner will no longer  be shown. The button will be re-enabled if any repository checks fail.  |
 | 2 | Main Control Area  | This area contains the "Next" and "Cancel" buttons which control the main flow of the wizard. |
-| 2.1 | Cancel Upgrade Button|   This button is always enabled although styled differently than other buttons. When clicked run repository checks for SLES SP1 & Cloud 6 Repositories. If any check returns any failure, the page redirects to [Cancel Upgrade after Repositories changed](Upgrade67-Cancel-Upgrade-after-Repositories). If all checks return success the page redirects to [Cancel Upgrade before Repositories changed](Upgrade67-Cancel-Upgrade-before-Repositories)  |
+| 2.1 | Cancel Upgrade Button|   This button is always enabled although styled differently than other buttons. When clicked run repository checks for for SLES SP2 & Cloud 7 repositories. If any check returns any success, the page redirects to [Cancel Upgrade after Repositories changed](Upgrade67-Cancel-Upgrade-after-Repositories). If all checks return failure the page redirects to [Cancel Upgrade before Repositories changed](Upgrade67-Cancel-Upgrade-before-Repositories)  |
 | 2.2   | Next Button  | This button will be disabled by default until the repository checks return success. When the user clicks on it, the user will be redirected to [Upgrade the Administration Server](Upgrade67-Administration-Server).  |
 | 3 | Status Section | This section shows the overall status and current step of the upgrade process. |
 | 3.1 | Status Item | All steps necessary to upgrade the cloud are displayed here. The current step is displayed to the user. No user interaction is possible. |
@@ -27,9 +27,9 @@
 6. "Check Again" button will be enabled at start and disabled when all administration server repositories checks pass successfully.
 7. "Next" button will be disabled at start, and until all administration server repositories checks pass successfully.
 8. "Next" button will redirect the user to [Upgrade Administration Server page](Upgrade67-Administration-Server).
-9. The "Cancel Upgrade" button is always enabled. Upon click repository checks will be run
-  1. If any check returns failure, the page redirects to [Cancel Upgrade after Repositories changed](Upgrade67-Cancel-Upgrade-after-Repositories). 
-  1. If all checks return success the page redirects to [Cancel Upgrade before Repositories changed](Upgrade67-Cancel-Upgrade-before-Repositories).
+9. The "Cancel Upgrade" button is always enabled. Upon click repository checks will be run for for SLES SP2 & Cloud 7 repositories
+  1. If any check returns success, the page redirects to [Cancel Upgrade after Repositories changed](Upgrade67-Cancel-Upgrade-after-Repositories). 
+  1. If all checks return failure the page redirects to [Cancel Upgrade before Repositories changed](Upgrade67-Cancel-Upgrade-before-Repositories).
 
 ## Test Cases
 ### TC.UPGRADE.ADMIN.REPOS.CHECK.01
