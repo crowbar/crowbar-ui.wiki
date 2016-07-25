@@ -1,8 +1,10 @@
 ## Wireframes
 ### Admin Repository Checks Page - Pre Checks State
 ![Administration Server Repository Checks Pre State](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%203.png)
-### Admin Repository Checks Page - Post Checks  State
+### Admin Repository Checks Page - Post Checks State
 ![Administration Server Repository Checks Post State](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%203a.png)
+### Admin Repository Checks Page - Post Checks State - Cancel Upgrade
+![Admin Repository Checks Page - Post Checks State - Cancel Upgrade](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%203b.png)
 
 ### Annotations
 | # | Component | Description |
