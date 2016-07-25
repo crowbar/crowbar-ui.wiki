@@ -25,7 +25,9 @@
 1. The "Next" button is disabled by default and is enabled once the first backup is completed.
 1. When the Crowbar Administrator clicks on "Next" button, he will be redirected to [Administration Server Repository Checks Page](Upgrade67-Administration-Server-Repository-Checks).
 1. The "Cancel" button is enabled by default.
-1. When the Crowbar Administrator clicks on "Cancel" button, he will be redirected to [Cancel Confirmation Page](Upgrade67-Cancel-Upgrade-before-Repositories).
+1. When the Crowbar Administrator clicks on "Cancel Upgrade" button, repository checks will be run
+  1. If any check returns failure, the page redirects to [Cancel Upgrade after Repositories changed](Upgrade67-Cancel-Upgrade-after-Repositories). 
+  1. If all checks return success the page redirects to [Cancel Upgrade before Repositories changed](Upgrade67-Cancel-Upgrade-before-Repositories)
 
 ## Test Cases
 ### TC.UPGRADE.ADMIN.BACKUP.01
