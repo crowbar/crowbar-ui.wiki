@@ -10,7 +10,7 @@
 | 1   | Administration Server Repository Check Section  | This section informs the user what requirements needs to be met before cancelling the upgrade process. |
 | 1.1   | Administration Server Repository Item   | Name of the Administration Server Repository Item and Status.  |
 | 1.2   | Check Button  | This button will be enabled by default. Once the user clicks on it, it will be disabled. A spinner will be displayed if the action takes more than 2 seconds. The button will be re-enabled if any repository checks fail.  |
-
+| 2 | Main Control Area  | This area contains the "Next" and "Cancel" buttons which control the main flow of the wizard. |
 | 3 | Status Section | When cancelling the upgrade process the Status Section is only slightly visible as cancelling it out of scope of the upgrade. |
 | 4 | Confirm Cancellation Modal | When shown, this modal is the only interactive element on the page. It contains information about cancelling the upgrade. The user must select one of the two buttons to proceed. |
 | 4.1 | Yes, cancel Upgrade Button | Clicking this button should return the cloud to it's previous state and redirect the page to the crowbar dashboard. |
