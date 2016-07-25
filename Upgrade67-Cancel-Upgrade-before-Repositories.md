@@ -6,13 +6,11 @@
 ### Annotations
 | # | Component | Description |
 | -------- | -------- | -------- |
-| 1   | Administration Server Repository Check Section  | This section informs the user what requirements needs to be met before cancelling the upgrade process. |
-| 1.1   | Administration Server Repository Item   | Name of the Administration Server Repository Item and Status.  |
-| 1.2   | Check Button  | This button will be enabled by default. Once the user clicks on it, it will be disabled. A spinner will be displayed if the action takes more than 2 seconds. The button will be re-enabled if any repository checks fail.  |
-| 2   | Main Control Area  | This area contains the "Return to SUSE OpenStack Cloud 6" button.  |
-| 2.1   | Return to SUSE OpenStack Cloud 6" Button  | This button will be disabled by default until the repository checks return success. When the user clicks on this button the page will redirect to the crowbar dashboard.  |
-| 3 | Status Section | When cancelling the upgrade process the Status Section is only slightly visible as cancelling it out of scope of the upgrade. |
-
+| 1   | Main UI Section  | This section is covered with a semi-transparent div making interaction with the underlying elements impossible. |
+| 2   | Main Control Section  | All elements in this section are disabled.  |
+| 3 | Status Section | This section is covered with a semi-transparent div making interaction with the underlying elements impossible. |
+| 4 | -------- | -------- |
+| 4 | -------- | -------- |
 
 ## Business Rules
 1. Crowbar Administrator must click on "Yes, cancel Upgrade" button to confirm cancellation.
