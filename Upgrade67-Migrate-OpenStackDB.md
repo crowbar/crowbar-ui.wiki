@@ -11,7 +11,7 @@
 | 1.2   | Migration Item | Name of the Migration Item and Status |
 | 2   | Main Control Area | This area contains the "Next" and "Cancel" buttons which control the main flow of the wizard.  |
 | 2.1   | Cancel Button  | This button is always enabled although styled differently than other buttons. It cancels the current process and returns the cloud to the state before starting the upgrade.  |
-| 2.2   | Next Button  | This button will be disabled by default until a backup is created. When the user clicks on it, the user will be redirected to [Migrate OpenStack Database page](Upgrade67-Migrate-OpenStackDB) |
+| 2.2   | Next Button  | This button will be disabled by default until a backup is created. When the user clicks on it, the user will be redirected to [Upgrade Nodes page](Upgrade67-Nodes) |
 | 3 | Status Section | This section shows the overall status and current step of the upgrade process. |
 | 3.1 | Status Item | All steps necessary to upgrade the cloud are displayed here. The current step is displayed to the user. No user interaction is possible.
 
