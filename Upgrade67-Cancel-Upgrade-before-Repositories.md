@@ -17,6 +17,8 @@
 1. Crowbar Administrator must click on "Yes, cancel Upgrade" button to confirm cancellation.
 1. "Yes, cancel Upgrade" button will redirect the user to the crowbar dashboard. The cloud will be returned to the state of SLES 12 SP2 with Cloud 6 and the latest updates.
 1. If the Crowbar Administrator clicks on "No, continue Upgrade" the page will redirect to the previous step. The cloud and app will be in the same state as before clicking "Cancel Upgrade".
+
+
 ## Test Cases
 ### TC.UPGRADE.ADMIN.REPOS.CANCEL.CONFIRM.01
 ### TC.UPGRADE.ADMIN.REPOS.CANCEL.CONFIRM.02
