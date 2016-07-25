@@ -15,8 +15,9 @@
 
 ## Business Rules
 1. Upgrade Administration Server Repositories Checks page can only be accessed by the Crowbar Administrator.
-2. Crowbar Administrator must successfully run  administration server repositories checks.
-3.  Administration server repositories checks for the Upgrade flow consist on:
+2. Crowbar Administrator must successfully run administration server repositories checks.
+3.  Administration server repositories checks for the Cancellation
+ flow consist of:
     1. SP1 repositories are in place
 4. In case of administration server repositories checks failure, the Crowbar Administrator will be notified
 5. In case of administration server repositories checks failure, the Crowbar Administrator will be able to trigger a new check.
