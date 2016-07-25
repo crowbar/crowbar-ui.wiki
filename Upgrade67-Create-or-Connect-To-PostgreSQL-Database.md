@@ -49,9 +49,10 @@
     3. Only numbers and period characters are allowed (IPv6? Hostnames?)
 10. "Next" button is disabled by default and enabled once all form fields meets their specified requirements and restrictions.
 11. "Next" button will trigger the Database creation if "Create a new Postgres DB" button is selected.
-12. "Next" button will trigger the Database connection if "Connect to an existing Postgres DB" button is selected.
+12. "Next" button will will be disabled when "Connect to an existing Postgres DB" button is selected.
+12. "Test Connection" button tests the connection and enables the "Next" button on success.
 13. Once the Database connection or creation is completed, the user will be redirected to [Migrate OpenStack Database page](Upgrade67-Migrate-OpenStackDB).
-14.  Validation errors will be notified to the Crowbar Administrator after he clicks on the "Next" button and whenever a form field doesn't meet all specified restrictions.
+14.  Validation errors will be notified to the Crowbar Administrator after he clicks on the "Test Connection" button, the "Next" button and whenever a form field doesn't meet all specified restrictions.
 15.  Backend problems will be notified to the Crowbar Administrator after he clicks on the "Next" button. 
 
 ## Test Cases
