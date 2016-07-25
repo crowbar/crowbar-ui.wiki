@@ -16,10 +16,7 @@
 ## Business Rules
 1. Backup Administrator Server page can only be accessed by the Crowbar Administrator.
 1. Crowbar Administrator must click on "Yes, cancel Upgrade" button to confirm cancellation.
-  1. On click repositories should be checked for SLES SP1 & Cloud 6 Repositories. 
-    1. If any check returns failure, the page, upon confirmation, redirects to [Cancel Upgrade after Repositories changed](Upgrade67-Cancel-Upgrade-after-Repositories)
-    1. If all checks return success, the page, upon confirmation, redirects to the crowbar dashboard.
-      1. The state of the nodes on the admin server is reset.
+1. The nodes states are reset on the Administration Server and the page redirects to the crowbar dashboard.
 1. If the Crowbar Administrator clicks on "No, continue Upgrade" the page will redirect to the previous step. The cloud and app will be in the same state as before clicking "Cancel Upgrade".
 
 
