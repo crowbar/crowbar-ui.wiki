@@ -13,18 +13,19 @@
 | 3 | Status Section | This section shows the overall status and current step of the upgrade process. |
 | 3.1 | Status Item | All steps necessary to upgrade the cloud is displayed here. The current step is displayed to the user. No user interaction is possible. |
 
-
-
 ## Business Rules
-1. Crowbar Administrator successfully downloads a backup created when clicking on "Create & Download Backup" button.
-  1. Upon clicking, the system will create a uniquely named g-zipped tar file containing the backup of the administration server configuration files.
-  2. This file will be downloaded in the browser directly
-  3. The "Create & Download Backup" button remains enabled as this action may be initiated multiple times
-  4. The "Next" button will be disabled on page load but enabled once the backup has been successfully downloaded at least once.
-2. Crowbar Administrator clicks on the "Cancel Upgrade" button.
-  1. Stop current process
-  2. Page redirects to the [Cancel Confirmation Page](Upgrade67-Cancel-Upgrade-before-Repositories).
-
+1. Backup Administrator Server page can only be accessed by the Crowbar Administrator.
+1. Crowbar Administrator must create a backup of the Administration Server.
+1. The "Create & Download Backup" button is always enabled
+1. When "Create & Download Backup" button is clicked, a new backup of the Administration Server is created in a gzip tar format.
+1. Multiple backup files can be created.
+1. The backup file is created with a unique file name.
+1. The backup file, once created, is stored in the Administration Server.
+1. A download of the backup file is being triggered once it's created.
+1. The "Next" button is disabled by default and is enabled once the first backup is completed.
+1. When the Crowbar Administrator clicks on "Next" button, he will be redirected to [Administration Server Repository Checks Page](Upgrade67-Administration-Server-Repository-Checks).
+1. The "Cancel" button is enabled by default.
+1. When the Crowbar Administrator clicks on "Cancel" button, he will be redirected to [Cancel Confirmation Page](Upgrade67-Cancel-Upgrade-before-Repositories).
 
 ## Test Cases
 ### TC.UPGRADE.ADMIN.BACKUP.01
