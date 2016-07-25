@@ -18,14 +18,15 @@
 ## Business Rules
 1. Upgrade Administration Server Repositories Checks page can only be accessed by the Crowbar Administrator.
 2. Crowbar Administrator must successfully run administration server repositories checks.
-3.  Administration server repositories checks for the Cancellation
- flow consist of:
-    1. SP1 repositories are in place
+3.  Administration server repositories checks for the Cancellation flow consist of:
+  1. SP1 repositories are in place
+  1. Cloud 6 repositories are in place  
 4. In case of administration server repositories checks failure, the Crowbar Administrator will be notified
 5. In case of administration server repositories checks failure, the Crowbar Administrator will be able to trigger a new check.
 6. "Check Again" button will be enabled at start and disabled when all administration server repositories checks pass successfully.
-7. "Return to SUSE OpenStack Cloud 6" button will be disabled at start, and until all administration server repositories checks pass successfully.
+7. "Return to SUSE OpenStack Cloud 6" button will be disabled at start and enabled when all administration server repositories checks pass successfully.
 8. "Return to SUSE OpenStack Cloud 6" button will redirect the user to the crowbar dashboard.
+
 ## Test Cases
 ### TC.UPGRADE.ADMIN.REPOS.CANCEL.CHECK.01
 ### TC.UPGRADE.ADMIN.REPOS.CANCEL.CHECK.02
