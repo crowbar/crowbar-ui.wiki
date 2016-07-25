@@ -1,7 +1,7 @@
 # Upgrade 6 to 7 IA:
 1. [Landing Page](Upgrade67-Landing-Page)
 1. [Backup Administration Server](Upgrade67-Backup-Administration-Server)
-  1. [Cancel Upgrade before Repositories](https://github.com/crowbar/crowbar-angular/wiki/Upgrade67-Cancel-Upgrade-before-Repositories)Upgrade67-Cancel-Upgrade-before-Repositories
+  1. [Cancel Upgrade before Repositories](https://github.com/crowbar/crowbar-angular/wiki/Upgrade67-Cancel-Upgrade-before-Repositories)
 1. [Administration Server Repository Checks](Upgrade67-Administration-Server-Repository-Checks)
   1. [Cancel Upgrade after Repositories](https://github.com/crowbar/crowbar-angular/wiki/Upgrade67-Cancel-Upgrade-after-Repositories)
 1. [Upgrade Administration Server](Upgrade67-Administration-Server)
