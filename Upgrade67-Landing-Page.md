@@ -3,6 +3,7 @@
 1. I need to prepare my cloud 6 for upgrading to cloud 7 and the system presents me with a list.
 1. I prepare my system according to the list presented by the system and initiate an action to recheck my cloud 6's availability for upgrade.
 1. The system checks my cloud 6, all checks pass, and the action to proceed is enabled.
+1. The user initiates the action to proceed to [Backup the Administration Server page](Upgrade67-Backup-Administration-Server) in order to begin the next step.
 
 ### Secondary
 1. I need to prepare my cloud 6 for upgrading to cloud 7 and the system presents me with a list.
