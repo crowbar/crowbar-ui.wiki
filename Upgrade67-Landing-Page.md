@@ -7,6 +7,7 @@
 
 ### Error Handling
 1. As a crowbar Administrator, I want to know all preliminary checks as well their status in order to proceed to the upgrade process.
+1. As a crowbar Administrator, I want to be informed in a flash message when the preliminary checks cannot be run.
 1. As a crowbar Administrator, I want to be informed in a flash message when the node states could not be set correctly after trying to proceed to the next step.
 
 
