@@ -1,6 +1,6 @@
 ## Wireframes
 ### Migrate OpenStack Database
-![Migrate OpenStack Database](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%206.png)
+![Migrate OpenStack Database](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%207.png)
 
 
 ### Annotations
