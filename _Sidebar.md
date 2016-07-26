@@ -9,4 +9,4 @@
 1. [Upgrade Nodes](Upgrade67-Nodes)
 
 ### Cancel Upgrade
-1. [Cancel Upgrade before Repositories](https://github.com/crowbar/crowbar-angular/wiki/Upgrade67-Cancel-Upgrade)
+1. [Cancel Upgrade](https://github.com/crowbar/crowbar-angular/wiki/Upgrade67-Cancel-Upgrade)
