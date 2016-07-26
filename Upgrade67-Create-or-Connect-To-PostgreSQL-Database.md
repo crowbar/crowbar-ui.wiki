@@ -17,7 +17,7 @@
 | 1.3 | Test Connection Button | This button initiates a test connection to the database with the information provided by the user. This button is enabled on page load and only disabled as long as the test is running. If the test takes more than 2 seconds a spinner is shown until the action has completed. Once the test is successfully run the "Next" button will be enabled. |
 | 2   | Main Control Area  | This area contains the "Next" button which controls the main flow of the wizard.  |
 | 2.1   | Cancel Upgrade Button  | This button is always enabled although styled differently than other buttons. It cancels the current process and returns the cloud to the state before starting the upgrade.  |
-| 2.2   | Next Button  | This button will be disabled by default. When creating a new database it will be enabled when the username and password fields are filled. When connecting to a database it will be enabled when the connection has been tested and returns success. When the user clicks on it, the user will be redirected to [Migrate OpenStack Database page](Upgrade67-Migrate-OpenStackDB) |
+| 2.2   | Next Button  | This button will be disabled by default. When creating a new database it will be enabled when the username and password fields are filled. When connecting to a database it will be enabled when the connection has been tested and returns success. When the user clicks on it, the user will be redirected to [Add-On Product Repository Check](Upgrade67-AddOn-Product-Repository-Checks). |
 | 3 | Status Section | This section shows the overall status and current step of the upgrade process. |
 | 3.1 | Status Item | All steps necessary to upgrade the cloud is displayed here. The current step is displayed to the user. No user interaction is possible.
 
@@ -51,7 +51,7 @@
 11. "Next" button will trigger the Database creation if "Create a new Postgres DB" button is selected.
 12. "Next" button will will be disabled when "Connect to an existing Postgres DB" button is selected.
 12. "Test Connection" button tests the connection and enables the "Next" button on success.
-13. Once the Database connection or creation is completed, the user will be redirected to [Migrate OpenStack Database page](Upgrade67-Migrate-OpenStackDB).
+13. Once the Database connection or creation is completed, the user will be redirected to [Add-On Product Repository Check](Upgrade67-AddOn-Product-Repository-Checks).
 14.  Validation errors will be notified to the Crowbar Administrator after he clicks on the "Test Connection" button, the "Next" button and whenever a form field doesn't meet all specified restrictions.
 15.  Backend problems will be notified to the Crowbar Administrator after he clicks on the "Next" button. 
 
