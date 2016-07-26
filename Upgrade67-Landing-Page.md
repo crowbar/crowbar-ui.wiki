@@ -26,12 +26,13 @@
 1. "Begin Upgrade" button is disabled until all preliminary checks are successful.
 1. "Begin Upgrade" button changes the status of the nodes to "upgrade".
 1. When clicked, "Begin Upgrade" button redirects the user to [Backup the Administration Server page](Upgrade67-Backup-Administration-Server).
-1. In case of preliminary checks failure, the Crowbar Administrator is notified
+1. In case of preliminary checks failure, the Crowbar Administrator is notified.
 1. In case of preliminary checks failure, the Crowbar Administrator is able to trigger a new check.
 1. In case of failure when setting the upgrade node-state button:
   1. The upgrade nodes-state is reverted.
   1. The user is notified. 
   1. The Crowbar Administrator remains on the current Landing page.
+1. The current repository information will be retrieved and stored in case of cancelling upgrade.
 
 ## Test Cases
 ### TC.UPGRADE.LANDING.01
