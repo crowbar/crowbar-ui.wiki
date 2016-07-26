@@ -1,22 +1,14 @@
 ## User Stories
+### UI
+1. As a crowbar Administrator, after clicking on the "Upgrade" link in cloud 6 I expect to see a landing page.
+1. As a crowbar Administrator, I want information about the upgrade process, a list of what I need to do per hand, and a button to recheck these items, as well as a way to initiate the upgrade process and proceed to [Backup the Administration Server page](Upgrade67-Backup-Administration-Server) when all preliminary requirements are met.
 
-**Legend:** 
-* "I" = "Crowbar Administrator"
-* "System" = "Angular App", "Crowbar" or "Sinatra App"
+### Backend
 
+### Error Handling
+1. As a crowbar Administrator, I want to know all preliminary checks as well their status in order to proceed to the upgrade process.
+1. As a crowbar Administrator, I want to be informed in a flash message when the node states could not be set correctly after trying to proceed to the next step.
 
-### Primary
-1. I need to prepare my cloud 6 for upgrading to cloud 7 and the system presents me with a list.
-1. I prepare my system according to the list presented by the system and initiate an action to recheck my cloud 6's availability for upgrade.
-1. The system checks my cloud 6, all checks pass, and the action to proceed is enabled.
-1. I initiate the action to proceed to [Backup the Administration Server page](Upgrade67-Backup-Administration-Server).
-
-### Secondary
-1. I need to prepare my cloud 6 for upgrading to cloud 7 and the system presents me with a list.
-1. I prepare my system according to the list presented by the system and initiate an action to recheck my cloud 6's availability for upgrade.
-1. The system checks my cloud 6 and presents with me a list of measures remaining be taken.
-1. Repeat last two steps at least 2 more times.
-1. User seeks the help of support.
 
 ### Acceptance Criteria
 1. The system presents a list of steps necessary to proceed with the upgrade from cloud 6 to 7 and their status.
