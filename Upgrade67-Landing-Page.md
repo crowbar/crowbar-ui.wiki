@@ -1,3 +1,19 @@
+## User Stories
+### Primary
+1. I want to begin upgrading my cloud 6 to cloud 7 (without any noticeable change to the workloads) so that I have the latest OpenStack release (neutron).
+1. I need to prepare my cloud 6 for upgrading to cloud 7 and the system presents me with a list.
+1. I prepare my system according to the list presented by the system and initiate an action to recheck my cloud 6's availability for upgrade.
+1. The system checks my cloud 6, all checks pass, and the action to proceed is enabled.
+
+### Secondary
+1. I want to begin upgrading my cloud 6 to cloud 7 (without any noticeable change to the workloads) so that I have the latest OpenStack release (neutron).
+1. I need to prepare my cloud 6 for upgrading to cloud 7 and the system presents me with a list.
+1. I prepare my system according to the list presented by the system and initiate an action to recheck my cloud 6's availability for upgrade.
+1. The system checks my cloud 6 and presents with me a list of measures remaining be taken.
+1. Repeat last two steps at least 2 more times.
+1. User seeks the help of support.
+
+
 ## Wireframes
 ### Landing Page - Preliminary Checks
 ![Preliminary Checks](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%201.png)
