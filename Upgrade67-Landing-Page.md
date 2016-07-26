@@ -1,20 +1,3 @@
-## User Stories
-### UI
-1. As a crowbar Administrator, after clicking on the "Upgrade" link in cloud 6 I expect to see a landing page.
-1. As a crowbar Administrator, I want information about the upgrade process, a list of what I need to do per hand, and a button to recheck these items, as well as a way to initiate the upgrade process and proceed to [Backup the Administration Server page](Upgrade67-Backup-Administration-Server) when all preliminary requirements are met.
-
-### Backend
-
-### Error Handling
-1. As a crowbar Administrator, I want to know all preliminary checks as well their status in order to proceed to the upgrade process.
-1. As a crowbar Administrator, I want to be informed in a flash message when the preliminary checks cannot be run.
-1. As a crowbar Administrator, I want to be informed in a flash message when the node states could not be set correctly after trying to proceed to the next step.
-
-
-### Acceptance Criteria
-1. The system presents a list of steps necessary to proceed with the upgrade from cloud 6 to 7 and their status.
-1. The system has a mechanism to check the status of these items which can be initiated by the user multiple times.
-1. When all items pass the check, the system allows the user to proceed to [Backup the Administration Server page](Upgrade67-Backup-Administration-Server).
 
 ## Wireframes
 ### Landing Page - Preliminary Checks
