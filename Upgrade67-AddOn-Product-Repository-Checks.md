@@ -1,8 +1,8 @@
 ## Wireframes
 ### Add-On Product Repository Checks Page - Pre Checks State
-![AddOn Product Repository Checks](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%207.png)
+![AddOn Product Repository Checks](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%206.png)
 ### Add-On Product Repository Checks Page - Post Checks  State
-![AddOn Product Repository Checks](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%207a.png)
+![AddOn Product Repository Checks](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%206a.png)
 
 ### Annotations
 | # | Component | Description |
