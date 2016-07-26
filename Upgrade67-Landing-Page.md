@@ -1,6 +1,9 @@
 ## User Stories
 
-Legend: "I" = Crowbar Administrator
+**Legend:** 
+* "I" = "Crowbar Administrator"
+* "System" = "Angular App", "Crowbar" or "Sinatra App"
+
 
 ### Primary
 1. I need to prepare my cloud 6 for upgrading to cloud 7 and the system presents me with a list.
