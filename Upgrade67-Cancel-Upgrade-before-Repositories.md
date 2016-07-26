@@ -1,6 +1,6 @@
 ## Wireframes
 ### Cancel Upgrade - Confirmation
-![Cancel Confirmation](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%204.png)
+![Cancel Confirmation](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%202a.png)
 
 
 ### Annotations
