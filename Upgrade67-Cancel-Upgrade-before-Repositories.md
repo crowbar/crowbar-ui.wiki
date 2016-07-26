@@ -1,6 +1,6 @@
 ## Wireframes
 ### Cancel Upgrade - Confirmation
-![Cancel Confirmation](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%204a.png)
+![Cancel Confirmation](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%204.png)
 
 
 ### Annotations
@@ -16,7 +16,7 @@
 ## Business Rules
 1. Backup Administrator Server page can only be accessed by the Crowbar Administrator.
 1. Crowbar Administrator must click on "Yes, cancel Upgrade" button to confirm cancellation.
-1. The nodes states are reset on the Administration Server and the page redirects to the crowbar dashboard.
+1. The repositories from Cloud 6 are are re-configured. The nodes states are reset on the Administration Server and the page redirects to the crowbar dashboard.
 1. If the Crowbar Administrator clicks on "No, continue Upgrade" the page will redirect to the previous step. The cloud and app will be in the same state as before clicking "Cancel Upgrade".
 
 
