@@ -12,6 +12,10 @@
 1. Repeat last two steps at least 2 more times.
 1. User seeks the help of support.
 
+### Acceptance Criteria
+1. The system presents a list of steps necessary to proceed with the upgrade from cloud 6 to 7
+1. The system has a mechanism to check the status of these items which can be initiated by the user
+1. When all items pass the check, the system allows the user to proceed to [Backup the Administration Server page](Upgrade67-Backup-Administration-Server)
 
 ## Wireframes
 ### Landing Page - Preliminary Checks
