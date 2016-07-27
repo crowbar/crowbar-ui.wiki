@@ -17,16 +17,17 @@
 
 ## Business Rules
 1. Migrate OpenStack Database page can only be accessed by the Crowbar Administrator.
-3. "Migrate OpenStack Database" button is enabled by default.
-3. When Crowbar Administrator clicks on "Migrate OpenStack Database" button the OpenStack migration will be triggered.
-4. OpenStack Database Migration consist on the following steps:
+1. "Migrate OpenStack Database" button is enabled by default.
+1. When clicked, "Migrate OpenStack Database" button triggers the OpenStack Database Migration.
+1. OpenStack Database Migration consist on the following steps:
     1. Stop OpenStack Services
     2. Create OpenStack Database Backup
     3. Migrate OpenStack Database (Needs clarification!)
-5. Crowbar Administrator can see the actual status of OpenStack Database Migration process.
-6. "Next" button is disabled by default and will be enabled once OpenStack Database Migration is completed successfully.
-7. Crowbar Administrator will be redirected to [Upgrade Nodes page](Upgrade67-Nodes) when click on "Next" button.
-8. Crowbar Administrator will be notified of any error during occurring during the OpenStack Database Migration process. 
+1. Crowbar Administrator can see the actual status of OpenStack Database Migration process.
+1. "Next" button is disabled by default.
+1. "Next" button will be enabled once OpenStack Database Migration is completed successfully.
+1. When clicked, the "Next" button redirects the Crowbar Administrator to [Upgrade Nodes page](Upgrade67-Nodes).
+1. Crowbar Administrator will be notified of any error during occurring during the OpenStack Database Migration process.
 
 ## Test Cases
 ### TC.UPGRADE.DATABASE.MIGRATION.01
