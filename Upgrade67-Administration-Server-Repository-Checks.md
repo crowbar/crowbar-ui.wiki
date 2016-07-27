@@ -24,7 +24,7 @@
     1. SP2 repositories are in place
 1. "Check" button is enabled by default.
 1. "Check" button is disabled when Crowbar Administrator clicks on it.
-1. When clicked, "Check" button triggers the administration server repositories checks when Crowbar Administrator clicks on it.
+1. When clicked, "Check" button triggers the administration server repositories checks.
 1. "Check" button will be enabled if any Administration server repositories checks fails.
 1. "Next" button is disabled by default.
 1. "Next" button is enabled when all administration server repositories checks pass successfully.
