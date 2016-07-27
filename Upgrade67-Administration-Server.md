@@ -15,12 +15,14 @@
 
 ## Business Rules
 1. Upgrade Administration Server page can only be accessed by the Crowbar Administrator.
-6. "Upgrade Administration Server" button will be enabled at start and disabled when the Crowbar Administrator clicks on it.
-7. "Upgrade Administration Server" button will trigger the Upgrade of the administration server and disable the "Cancel Upgrade" button.
-8. Once the Upgrade is completed, the user will be redirected to [create a, or connect to, a PostrGresDB](Upgrade67-Create-or-Connect-To-PostgreSQL-Database).
-9. Clicking the "Cancel Upgrade" button runs repository checks for SLES SP1 & Cloud 6 repositories
-  1. If any check returns failure, the page redirects to [Cancel Upgrade after Repositories changed](Upgrade67-Cancel-Upgrade-after-Repositories). 
-  1. If all checks return success the page redirects to [Cancel Upgrade before Repositories changed](Upgrade67-Cancel-Upgrade-before-Repositories).
+1. "Upgrade Administration Server" button is enabled by default.
+1. When clicked, "Upgrade Administration Server" button will be disabled.
+1. When clicked, "Upgrade Administration Server" button will trigger the Upgrade of the administration server.
+1. "Cancel Upgrade" button will be disabled when the Upgrade of the administration server is triggered.
+1. Once the Upgrade of the administration server is completed, the "Next" button will be enabled.
+1. Once clicked, the "Next" button redirects the Crowbar Administrator to [create a, or connect to, a PostrGresDB](Upgrade67-Create-or-Connect-To-PostgreSQL-Database).
+1. The "Cancel Upgrade" button is enabled by default.
+1. When clicked, the "Cancel Upgrade" button triggers the "Cancel Upgrade" modal window.
 
 ## Test Cases
 ### TC.UPGRADE.ADMIN.UPGRADE.01
