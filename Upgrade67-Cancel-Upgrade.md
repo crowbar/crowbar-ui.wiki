@@ -14,10 +14,15 @@
 | 4.2 | No, return to Upgrade Button | Clicking this button returns the user to the previous step at exactly the same state as before. |
 
 ## Business Rules
-1. Backup Administrator Server page can only be accessed by the Crowbar Administrator.
-1. Crowbar Administrator must click on "Yes, cancel Upgrade" button to confirm cancellation.
-1. The repositories from Cloud 6 are are re-configured. The nodes states are reset on the Administration Server and the page redirects to the crowbar dashboard.
-1. If the Crowbar Administrator clicks on "No, continue Upgrade" the page will redirect to the previous step. The cloud and app will be in the same state as before clicking "Cancel Upgrade".
+1. "No, return to Upgrade" and "Yes, cancel Upgrade" buttons are enabled by default.
+1. "No, return to Upgrade" button lets the Crowbar Administrator continue with the Upgrade process.
+1. "Yes, cancel Upgrade" button triggers the "Cancelation routine".
+1. "Cancelation routine" consist on the following steps:
+  1. SLES SP1 repositories are restored.
+  1. Cloud 6 repositories are restored.
+  1. Nodes Status is reverted from "upgrade" to "ready"
+1. Once "Cancelation routine" is completed, the Crowbar Administrator will be redirected to Cloud 6 Dashboard page.
+1. In case of failure in the "Cancelation routine", the Crowbar Administrator will be notified.
 
 
 ## Test Cases
