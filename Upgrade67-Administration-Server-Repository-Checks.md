@@ -30,7 +30,6 @@
 1. "Next" button is enabled when all administration server repositories checks pass successfully.
 1. When clicked, "Next" button redirects the user to [Upgrade Administration Server page](Upgrade67-Administration-Server).
 1. In case of administration server repositories checks failure, the Crowbar Administrator will be notified
-1. "Check Again" button will be enabled at start and disabled when all administration server repositories checks pass successfully.
 1. The "Cancel Upgrade" button is enabled by default.
 1. When clicked, the "Cancel Upgrade" button triggers the ["Cancel Upgrade" modal window](Upgrade67-Cancel-Upgrade).
 
