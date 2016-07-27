@@ -17,14 +17,18 @@
 
 ## Business Rules
 1. Upgrade Add-On Product Repositories Checks page can only be accessed by the Crowbar Administrator.
-2. Crowbar Administrator must successfully run  administration server repositories checks.
-3.  Add-On Product Repositories checks for the Upgrade flow consist on:
-    1. SP2 repositories are in place
-4. In case of  Add-On Product Repositories checks failure, the Crowbar Administrator will be notified
-5. In case of  Add-On Product Repositories checks failure, the Crowbar Administrator will be able to trigger a new check.
-6. "Check Again" button will be enabled at start and disabled when all administration server repositories checks pass successfully.
-7. "Next" button will be disabled at start, and until all administration server repositories checks pass successfully.
-8. "Next" button will redirect the user to [Migrate OpenStack Database page](Upgrade67-Migrate-OpenStackDB).
+1. Crowbar Administrator must successfully run  AddOn Products Repository checks only if an AddOn product has been installed.
+1. AddOn Product Repositories checks for the Upgrade flow consist on:
+  1. If Hight Availability (HA) AddOn is installed, check HA repositories are in place
+  1. If Ceph Storage AddOn is installed, check Ceph Storage repositories are in place
+1. "Check" button is enabled by default.
+1. When clicked, "Check" button is disabled.
+1. When clicked, "Check" button will trigger the AddOn Product Repositories checks.
+1. "Next" button is disabled by default.
+1. "Next" button is enabled when all AddOn Product Repositories checks pass successfully.
+1. When clicked, "Next" button will redirect the Crowbar Administrator to [Migrate OpenStack Database page](Upgrade67-Migrate-OpenStackDB).
+1. In case of Add-On Product Repositories checks failure, the "Check" button will be enabled.
+1. In case of Add-On Product Repositories checks failure, the Crowbar Administrator will be notified.
 
 ## Test Cases
 ### TC.UPGRADE.ADMIN.REPOS.CHECK.01
