@@ -23,37 +23,49 @@
 
 ## Business Rules
 1. Upgrade Database Configuration page can only be accessed by the Crowbar Administrator.
-2. Crowbar Administrator must specify a Postgres database for Crowbar to connect with, either by creating a new one or specifying an existing one.
-3. "Create a new Postgres DB" button will be enabled and selected by default.
-4. "Connect to an existing Postgres DB" button will be enabled and unselected by default.
-5. "Create a new Postgres DB" and "Connect to an existing Postgres DB" buttons are mutually exclusive.
-6. "Username" field will be displayed on all cases and needs to meet the following restrictions:
+1. Crowbar Administrator must specify a Postgres database for Crowbar to connect with, either by creating a new one or specifying an existing one.
+1. "Create a new Postgres DB" button will be enabled and selected by default.
+1. "Connect to an existing Postgres DB" button will be enabled and unselected by default.
+1. "Create a new Postgres DB" and "Connect to an existing Postgres DB" buttons are mutually exclusive.
+1. "Username" field will be displayed on all cases and needs to meet the following restrictions:
     1. Required
     1. Minimum length: 4 characters
     2. Maximum length: 250 characters
     3. Only Alphanumeric characters are allowed
-7. "Password" field will be displayed on all cases and needs to meet the following restrictions:
+1. "Password" field will be displayed on all cases and needs to meet the following restrictions:
     1. Required
     1. Minimum length: 4 characters
-    2. Maximum length: 250 characters
-    3. Only Alphanumeric characters are allowed (Special characters? Encoding? UTF-8?)
-8. "Table Prefix" field will be displayed "Connect to an existing Postgres DB" is selected and needs to meet the following restrictions:
+    1. Maximum length: 250 characters
+    1. Only Alphanumeric characters are allowed (Special characters? Encoding? UTF-8?)
+1. "Next" button is disabled by default.
+1. When "Create a new Postgres DB" button is selected:
+  1. "Next" button will trigger the Database creation.
+  1. After Database creation, the Crowbar Administrator will be redirected to [Add-On Product Repository Check](Upgrade67-AddOn-Product-Repository-Checks).
+1. When "Connect to an existing Postgres DB" button is selected:
+  1. "Table Prefix" field will be displayed when "Connect to an existing Postgres DB" is selected and needs to meet the following restrictions:
     1. Required
     1. Minimum length: 4 characters
-    2. Maximum length: 250 characters
-    3. Only Alphanumeric characters are allowed (Special characters? Encoding? UTF-8?)
-9. "Server IP Address" field will be displayed on all cases and needs to meet the following restrictions:
+    1. Maximum length: 250 characters
+    1. Only Alphanumeric characters are allowed (Special characters? Encoding? UTF-8?)
+  1. "Server IP Address" field will be displayed when "Connect to an existing Postgres DB" is selected and needs to meet the following restrictions:
     1. Required
     1. Minimum length: 7 characters
-    2. Maximum length: 15 characters
-    3. Only numbers and period characters are allowed (IPv6? Hostnames?)
-10. "Next" button is disabled by default and enabled once all form fields meets their specified requirements and restrictions.
-11. "Next" button will trigger the Database creation if "Create a new Postgres DB" button is selected.
-12. "Next" button will will be disabled when "Connect to an existing Postgres DB" button is selected.
-12. "Test Connection" button tests the connection and enables the "Next" button on success.
-13. Once the Database connection or creation is completed, the user will be redirected to [Add-On Product Repository Check](Upgrade67-AddOn-Product-Repository-Checks).
-14.  Validation errors will be notified to the Crowbar Administrator after he clicks on the "Test Connection" button, the "Next" button and whenever a form field doesn't meet all specified restrictions.
-15.  Backend problems will be notified to the Crowbar Administrator after he clicks on the "Next" button. 
+    1. Maximum length: 15 characters
+    1. Only numbers and period characters are allowed (IPv6? Hostnames?)
+  1. "Port" field will be displayed when "Connect to an existing Postgres DB" is selected and needs to meet the following restrictions:
+    1. Required
+    1. Minimum length: 1 character
+    1. Maximum length: 5 characters
+    1. Only numbers are allowed
+    1. Default value: 5432
+  1. "Test Connection" button is displayed.
+  1. "Test Connection" button is enabled once all form fields meets their specified requirements and restrictions.
+  1. "Test Connection" tests the database connection with the provided IP/hostname, port number, table prefix, username and password.
+  1. If the database connection is successfully made, "Test Connection" button will be disabled and "Next" button will be enabled.
+  1. "Next" button will be enabled when the database connection test is successfully done.
+  1. When clicked, "Next" button will redirect the Crowbar Administrator to [Add-On Product Repository Check](Upgrade67-AddOn-Product-Repository-Checks).
+  1. When any form element change its values, "Next" button will be disabled and "Test Connection" button will be enabled.
+1. In case of errors, the Crowbar Administrator will be notified.
 
 ## Test Cases
 ### TC.UPGRADE.DATABASE.NEW.01
