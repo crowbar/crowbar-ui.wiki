@@ -21,7 +21,8 @@
 1. Upgrade Administration Server Repositories Checks page can only be accessed by the Crowbar Administrator.
 1. Crowbar Administrator must successfully run administration server repositories checks.
 1. Administration server repositories checks for the Upgrade flow consist on:
-    1. SP2 repositories are in place
+  1. SP2 repositories are in place.
+  1. Cloud 7 repository is in place.
 1. "Check" button is enabled by default.
 1. When clicked, "Check" button will be disabled.
 1. When clicked, "Check" button triggers the administration server repositories checks.
