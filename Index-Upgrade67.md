@@ -9,3 +9,6 @@
 1. [Migrate OpenStack DB](Upgrade67-Migrate-OpenStackDB)
 1. [Add-On Product Repository Checks](Upgrade67-AddOn-Product-Repository-Checks)
 1. [Upgrade Nodes](Upgrade67-Nodes)
+
+### Cancel Upgrade
+1. [Cancel Upgrade](Upgrade67-Cancel-Upgrade)
