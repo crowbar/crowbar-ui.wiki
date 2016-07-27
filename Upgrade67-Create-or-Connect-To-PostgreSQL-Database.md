@@ -62,7 +62,6 @@
   1. "Test Connection" button is enabled once all form fields meets their specified requirements and restrictions.
   1. "Test Connection" tests the database connection with the provided IP/hostname, port number, table prefix, username and password.
   1. If the database connection is successfully made, "Test Connection" button will be disabled and "Next" button will be enabled.
-  1. "Next" button will be enabled when the database connection test is successfully done.
   1. When clicked, "Next" button will redirect the Crowbar Administrator to [Add-On Product Repository Check](Upgrade67-AddOn-Product-Repository-Checks).
   1. When any form element change its values, "Next" button will be disabled and "Test Connection" button will be enabled.
 1. In case of errors, the Crowbar Administrator will be notified.
