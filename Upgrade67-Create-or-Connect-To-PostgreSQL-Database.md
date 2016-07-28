@@ -68,8 +68,11 @@
     1. Default value: 5432
   1. "Connect to Database" button:
     1. Is displayed.
-    1. Is enabled once all form fields meets their specified requirements and restrictions.
-    1. When clicked, connects to the database with the provided IP/hostname, port number, table prefix, username and password.
+    1. Is enabled once all form fields pass inline validation.
+    1. When clicked, will trigger validations.
+    1. If validations are successful, will trigger the Database creation with the provided IP/hostname, port number, table prefix, username and password.
+    1. If any errors in Database creation occurs they will be shown inline in the offending fields.
+    1. After validation or creation errors re-enable the "Create new Database" button when the field values are changed in any way.
   1. If the database connection is successfully made, "Connect to Database" button, "Create new Database" tab and all input fields will be disabled
   1. If the database connection is successfully made, the "Next" button will be enabled.
   1. When any form element change its values, "Next" button will be disabled and "Test Connection" button will be enabled.
