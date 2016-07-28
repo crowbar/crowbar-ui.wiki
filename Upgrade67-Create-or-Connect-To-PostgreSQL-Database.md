@@ -25,9 +25,9 @@
 ## Business Rules
 1. Upgrade Database Configuration page can only be accessed by the Crowbar Administrator.
 1. Crowbar Administrator must specify a Postgres database for Crowbar to connect with, either by creating a new one or specifying an existing one.
-1. "Create a new Postgres DB" button will be enabled and selected by default.
-1. "Connect to an existing Postgres DB" button will be enabled and unselected by default.
-1. "Create a new Postgres DB" and "Connect to an existing Postgres DB" buttons are mutually exclusive.
+1. "Create a new Postgres DB" tab will be enabled and selected by default.
+1. "Connect to an existing Postgres DB" tab will be enabled and unselected by default.
+1. "Create a new Postgres DB" and "Connect to an existing Postgres DB" tabs are mutually exclusive.
 1. "Username" field will be displayed on all cases and needs to meet the following restrictions:
     1. Required
     1. Minimum length: 4 characters
