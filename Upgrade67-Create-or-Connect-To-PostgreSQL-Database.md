@@ -39,9 +39,10 @@
     1. Maximum length: 250 characters
     1. Only Alphanumeric characters are allowed (Special characters? Encoding? UTF-8?)
 1. "Next" button is disabled by default.
-1. When "Create a new Postgres DB" button is selected:
-  1. "Next" button will trigger the Database creation.
-  1. After Database creation, the Crowbar Administrator will be redirected to [Add-On Product Repository Check](Upgrade67-AddOn-Product-Repository-Checks).
+1. When "Create a new Postgres DB" tab is selected:
+  1. "Create Database" button will trigger the Database creation.
+  1. If the database is successfully created, "Create Database" button and all input fields will be disabled, as well as the "Connect to existing Database" tab. The "Next" button will be enabled.
+  1. When clicking the "Next" button the Crowbar Administrator will be redirected to [Add-On Product Repository Check](Upgrade67-AddOn-Product-Repository-Checks).
 1. When "Connect to an existing Postgres DB" button is selected:
   1. "Table Prefix" field will be displayed when "Connect to an existing Postgres DB" is selected and needs to meet the following restrictions:
     1. Required
@@ -59,10 +60,10 @@
     1. Maximum length: 5 characters
     1. Only numbers are allowed
     1. Default value: 5432
-  1. "Test Connection" button is displayed.
-  1. "Test Connection" button is enabled once all form fields meets their specified requirements and restrictions.
-  1. "Test Connection" tests the database connection with the provided IP/hostname, port number, table prefix, username and password.
-  1. If the database connection is successfully made, "Test Connection" button will be disabled and "Next" button will be enabled.
+  1. "Connect to Database" button is displayed.
+  1. "Connect to Database" button is enabled once all form fields meets their specified requirements and restrictions.
+  1. "Connect to Database" connects to the database with the provided IP/hostname, port number, table prefix, username and password.
+  1. If the database connection is successfully made, "Connect to Database" button and all input fields will be disabled, as well as the "Create new Database" tab. The "Next" button will be enabled.
   1. When clicked, "Next" button will redirect the Crowbar Administrator to [Add-On Product Repository Check](Upgrade67-AddOn-Product-Repository-Checks).
   1. When any form element change its values, "Next" button will be disabled and "Test Connection" button will be enabled.
 1. In case of errors, the Crowbar Administrator will be notified.
