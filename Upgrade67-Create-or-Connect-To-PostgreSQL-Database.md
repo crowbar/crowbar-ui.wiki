@@ -73,7 +73,7 @@
     1. If validations are successful, will trigger the Database creation with the provided IP/hostname, port number, table prefix, username and password.
     1. If any errors in Database creation occurs they will be shown inline in the offending fields.
     1. After validation or creation errors re-enable the "Create new Database" button when the field values are changed in any way.
-  1. If the database connection is successfully made, "Connect to Database" button, "Create new Database" tab and all input fields will be disabled
+  1. If the database connection is successfully made, "Create new Database" button, "Create new Database" tab and all input fields will be disabled
   1. If the database connection is successfully made, the "Next" button will be enabled.
 1. "Next" button is disabled by default.
 1. When clicked, "Next" button will redirect the Crowbar Administrator to [Add-On Product Repository Check](Upgrade67-AddOn-Product-Repository-Checks).
