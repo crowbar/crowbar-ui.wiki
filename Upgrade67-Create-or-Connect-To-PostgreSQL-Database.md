@@ -49,7 +49,7 @@
     1. Minimum length: 4 characters
     1. Maximum length: 250 characters
     1. Only Alphanumeric characters are allowed (Special characters? Encoding? UTF-8?)
-  1. "Server IP Address" field will be displayed when "Connect to an existing Postgres DB" is selected and needs to meet the following restrictions:
+  1. "Server" field will be displayed when "Connect to an existing Postgres DB" is selected and needs to meet the following restrictions:
     1. Required
     1. Minimum length: 7 characters
     1. Maximum length: 15 characters
