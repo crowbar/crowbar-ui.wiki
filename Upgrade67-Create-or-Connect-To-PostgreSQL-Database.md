@@ -75,7 +75,6 @@
     1. After validation or creation errors re-enable the "Create new Database" button when the field values are changed in any way.
   1. If the database connection is successfully made, "Connect to Database" button, "Create new Database" tab and all input fields will be disabled
   1. If the database connection is successfully made, the "Next" button will be enabled.
-  1. When any form element change its values, "Next" button will be disabled and "Test Connection" button will be enabled.
 1. "Next" button is disabled by default.
 1. When clicked, "Next" button will redirect the Crowbar Administrator to [Add-On Product Repository Check](Upgrade67-AddOn-Product-Repository-Checks).
 1. Validations:
