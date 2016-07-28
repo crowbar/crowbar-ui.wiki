@@ -77,11 +77,6 @@
   1. If the database connection is successfully made, the "Next" button will be enabled.
 1. "Next" button is disabled by default.
 1. When clicked, "Next" button will redirect the Crowbar Administrator to [Add-On Product Repository Check](Upgrade67-AddOn-Product-Repository-Checks).
-1. Validations:
-  1. Input fields formats are validated on focus out.
-  1. Displayed input fields formats are validated when "Create Database" or "Connect to Database" buttons are clicked.
-  1. If a validation error occurs, Crowbar Administrator will be notified.
-1. In case of API errors, the Crowbar Administrator will be notified.
 
 ## Test Cases
 ### TC.UPGRADE.DATABASE.NEW.01
