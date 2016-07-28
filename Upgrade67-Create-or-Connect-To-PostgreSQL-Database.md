@@ -44,10 +44,9 @@
     1. When clicked, will trigger validations.
     1. When clicked, will be disabled.
     1. Validation errors will be displayed to the user inline in the offending fields.
-    1. When the field values are changed in any way, re-enable the "Create new Database" button.
     1. If validations are successful, will trigger the Database creation.
     1. If any errors in Database creation occurs they will be shown inline in the offending fields.
-    1. When the field values are changed in any way, re-enable the "Create new Database" button.
+    1. After validation or creation errors re-enable the "Create new Database" button when the field values are changed in any way.
   1. When the database is successfully created, "Create Database" button, "Connect to existing Database" tab and all input fields will be disabled.
   1. When the database is successfully created, the "Next" button will be enabled.
 1. When "Connect to an existing Postgres DB" button is selected:
