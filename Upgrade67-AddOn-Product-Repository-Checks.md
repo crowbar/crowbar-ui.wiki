@@ -26,7 +26,7 @@
 1. When clicked, "Check" button will trigger the Add-On Product Repositories checks.
 1. "Next" button is disabled by default.
 1. "Next" button is enabled when all Add-On Product Repositories checks pass successfully.
-1. When clicked, "Next" button will redirect the Crowbar Administrator to [Stop OpenStack Services](Upgrade67- Stop OpenStack Services).
+1. When clicked, "Next" button will redirect the Crowbar Administrator to [Stop OpenStack Services](Upgrade67-Stop OpenStack Services).
 1. In case of Add-On Product Repositories checks failure, the "Check" button will be enabled.
 1. In case of Add-On Product Repositories checks failure, the Crowbar Administrator will be notified.
 
