@@ -6,7 +6,7 @@
 ### Annotations
 | # | Component | Description |
 | -------- | -------- | -------- |
-| 1 |  Stop OpenStack Services Section | This section explains that services will be stopped and that the services will be stopped when the user clicks on the button. |
+| 1 |  Stop OpenStack Services Section | This section explains that services will be stopped and that a backup of the database will be created when the user clicks on the button. |
 | 1.1   |  Stop OpenStack Services Button  | This button will be enabled by default. Once the user clicks on it, it will be disabled. A spinner will be displayed if the action takes more than 2 seconds. When this action is finished, enable the "Next" button. |
 | 1.2   | OpenStack Service Item | Name of the service Item and Status |
 | 2   | Main Control Area | This area contains the "Next" and "Cancel Upgrade" buttons which control the main flow of the wizard.  |
