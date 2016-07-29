@@ -29,7 +29,7 @@
 1. Crowbar Administrator will be notified of any error during occurring during the Stop OpenStack Services process.
 
 ## Test Cases
-### TC.UPGRADE.DATABASE.MIGRATION.01
+### TC.UPGRADE.SERVICES.STOP.01
 
 ## User Stories
 - (A list of Trello cards to track the implementation of this page)
