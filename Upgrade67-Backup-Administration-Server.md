@@ -13,6 +13,9 @@
 | 3 | Status Section | This section shows the overall status and current step of the upgrade process. |
 | 3.1 | Status Item | All steps necessary to upgrade the cloud is displayed here. The current step is displayed to the user. No user interaction is possible. |
 
+## High Definition Mockups
+![Hi-Def Comp of Backup step](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/backup-comp.png)
+
 ## Business Rules
 1. Backup Administrator Server page can only be accessed by the Crowbar Administrator.
 1. Crowbar Administrator must create a backup of the Administration Server.
