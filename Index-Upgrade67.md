@@ -14,5 +14,4 @@
 1. [Cancel Upgrade](Upgrade67-Cancel-Upgrade)
 
 ## Detailed Information:
-![](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/crowbar-upgrade-button-states.pdf)
-![Detailed information about the buttons can be found here.](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/crowbar-upgrade-button-states.pdf)
+[Detailed Information about Buttons](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/crowbar-upgrade-button-states.pdf)
