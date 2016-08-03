@@ -9,7 +9,7 @@
 | 1.1   | Upgrade Admin Server button  | This button will be enabled by default. On mouseOver show the hover state. Once the user clicks on it, it will be disabled. A spinner will be displayed if the action takes more than 2 seconds. The "Cancel Upgrade" button will be disabled after clicking the "Upgrade Admin Server" button. |
 | 2   | Main Control Section  | This Section contains the "Next" and "Cancel Upgrade" buttons which control the main flow of the wizard.  |
 | 2.1   | Cancel Upgrade Button  | This button is enabled by default, on mouseOver should show the hover state and will be disabled once the Upgrade administration server process is triggered. When clicked, ["Cancel Upgrade" modal window](Upgrade67-Cancel-Upgrade) will be displayed |
-| 2.2   | Next Button  | This button will be disabled by default until the administration server has been successfully updated. On mouseOver show the hover state.  When the user clicks on it, the user will be redirected to [create a, or connect to, a PostrGresDB](Upgrade67-Create-or-Connect-To-PostgreSQL-Database).  |
+| 2.2   | Next Button  | This button will be disabled by default until the administration server has been successfully updated. When enabled, on mouseOver show the hover state. When the user clicks on it, the user will be redirected to [create a, or connect to, a PostrGresDB](Upgrade67-Create-or-Connect-To-PostgreSQL-Database).  |
 | 3 | Status Section | This section shows the overall status and current step of the upgrade process. |
 | 3.1 | Status Item | All steps necessary to upgrade the cloud are displayed here. The current step is displayed to the user. No user interaction is possible. |
 
