@@ -6,7 +6,7 @@
 | # | Component | Description |
 | -------- | -------- | -------- |
 | 1 | Upgrade Section | This section contains information about upgrading the administration server as well as a button to trigger the upgrade. 
-| 1.1   | Upgrade Admin Server button  | This button will be enabled by default. Once the user clicks on it, it will be disabled. A spinner will be displayed if the action takes more than 2 seconds. The "Cancel Upgrade" button will be disabled after clicking the "Upgrade Admin Server" button. |
+| 1.1   | Upgrade Admin Server button  | This button will be enabled by default. On mouseOver show the hover state. Once the user clicks on it, it will be disabled. A spinner will be displayed if the action takes more than 2 seconds. The "Cancel Upgrade" button will be disabled after clicking the "Upgrade Admin Server" button. |
 | 2   | Main Control Section  | This Section contains the "Next" and "Cancel Upgrade" buttons which control the main flow of the wizard.  |
 | 2.1   | Cancel Upgrade Button  | This button is enabled by default, although styled differently than other buttons and will be disabled once the Upgrade administration server process is triggered. When clicked, ["Cancel Upgrade" modal window](Upgrade67-Cancel-Upgrade) will be displayed |
 | 2.2   | Next Button  | This button will be disabled by default until the administration server has been successfully updated. When the user clicks on it, the user will be redirected to [create a, or connect to, a PostrGresDB](Upgrade67-Create-or-Connect-To-PostgreSQL-Database).  |
