@@ -8,7 +8,7 @@
 | 1   | Backup Section  | This section contains information about the backup and the button to initiate it.  |
 | 1.1   | Create & Download Backup button  | This button is always enabled. When the user clicks on it a backup will be created with a unique name. A spinner will be displayed if the action takes more than 2 seconds.  |
 | 2   | Main Control Section  | This section contains the "Next" and "Cancel Upgrade" buttons which control the main flow of the wizard.  |
-| 2.1   | Cancel Upgrade Button  | This button is always enabled although styled differently than other buttons. When clicked run repository checks for for SLES SP1 & Cloud 6 repositories. If any check returns failure, the page redirects to [Cancel Upgrade after Repositories changed](Upgrade67-Cancel-Upgrade-after-Repositories). If all checks return success the page redirects to [Cancel Upgrade before Repositories changed](Upgrade67-Cancel-Upgrade-before-Repositories) |
+| 2.1   | Cancel Upgrade Button  | This button is always enabled although styled differently than other buttons. When clicked, ["Cancel Upgrade" modal window](Upgrade67-Cancel-Upgrade) will be displayed |
 | 2.2   | Next Button  | This button will be disabled by default until a backup is created. This button redirects the user to [Administration Server Repository Checks Page](Upgrade67-Administration-Server-Repository-Checks).  |
 | 3 | Status Section | This section shows the overall status and current step of the upgrade process. |
 | 3.1 | Status Item | All steps necessary to upgrade the cloud is displayed here. The current step is displayed to the user. No user interaction is possible. |
@@ -27,9 +27,7 @@
 1. A download of the backup file is being triggered once it's created.
 1. The "Next" button is disabled by default and is enabled once the first backup is completed.
 1. When the Crowbar Administrator clicks on "Next" button, he will be redirected to [Administration Server Repository Checks Page](Upgrade67-Administration-Server-Repository-Checks).
-1. The "Cancel Upgrade" button is always enabled. Upon click SLES SP1 & Cloud 6 repository checks will be run
-  1. If any check returns success, the page redirects to [Cancel Upgrade after Repositories changed](Upgrade67-Cancel-Upgrade-after-Repositories). 
-  1. If all checks return failure the page redirects to [Cancel Upgrade before Repositories changed](Upgrade67-Cancel-Upgrade-before-Repositories).
+1. When clicked, the "Cancel Upgrade" button triggers the ["Cancel Upgrade" modal window](Upgrade67-Cancel-Upgrade).
 
 ## Test Cases
 ### TC.UPGRADE.ADMIN.BACKUP.01
