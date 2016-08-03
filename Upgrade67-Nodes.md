@@ -10,7 +10,7 @@
 | 1.2 | List of steps | This lists all the necessary steps and overview information as the total status |
 | 1.2.1 | Current state of step | This lists the detailed information about the state of current node (either control node or compute node |
 | 2   | Main Control Area  | This area contains the "Finish" button which controls the main flow of the wizard.  |
-| 2.1   | Finish Button  | This button will be disabled by default until the migration and re-applying of barclamps returns success. When the user clicks on it, the user will be redirected to the crowbar dashboard of SUSE OpenStack Cloud 7.  |
+| 2.1   | Finish Button  | This button will be disabled by default until the migration and re-applying of barclamps returns success. When enabled, on mouseOver show the hover state. When the user clicks on it, the user will be redirected to the crowbar dashboard of SUSE OpenStack Cloud 7.  |
 | 3 | Status Section | This section shows the overall status and current step of the upgrade process. |
 | 3.1 | Status Item | All steps necessary to upgrade the cloud is displayed here. The current step is displayed to the user. No user interaction is possible. |
 
