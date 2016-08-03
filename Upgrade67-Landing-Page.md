@@ -4,6 +4,8 @@
 ![Preliminary Checks](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%201.png)
 ### Landing Page - Checks Complete
 ![Checks Complete](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%201a.png)
+### High Definition Mockup
+![Landing Page Design](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/landing-comp.png)
 
 ## Annotations
 | # | Component | Description |
