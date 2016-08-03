@@ -13,7 +13,7 @@
 | 1.2   | Check Again Button  | This button will be enabled by default. On mouseOver show the hover state. Once the user clicks on it, it will be disabled. A spinner will be displayed if the action takes more than 2 seconds. When the action is finished the spinner will no longer  be shown. The button will be re-enabled if any repository checks fail.  |
 | 2 | Main Control Area  | This area contains the "Next" and "Cancel Upgrade" buttons which control the main flow of the wizard. |
 | 2.1   | Cancel Upgrade Button  | This button is always enabled. On mouseOver show the hover state. When clicked, ["Cancel Upgrade" modal window](Upgrade67-Cancel-Upgrade) will be displayed |
-| 2.2   | Next Button  | This button will be disabled by default until the repository checks return success. When the user clicks on it, the user will be redirected to [Upgrade the Administration Server](Upgrade67-Administration-Server).  |
+| 2.2   | Next Button  | This button will be disabled by default until the repository checks return success. When enabled, on mouseOver show the hover state. When the user clicks on it, the user will be redirected to [Upgrade the Administration Server](Upgrade67-Administration-Server).  |
 | 3 | Status Section | This section shows the overall status and current step of the upgrade process. |
 | 3.1 | Status Item | All steps necessary to upgrade the cloud are displayed here. The current step is displayed to the user. No user interaction is possible. |
 
