@@ -1,3 +1,4 @@
+![](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/here-be-dragons-300x30011.jpg)
 ## Wireframes
 ### Upgrade Nodes
 ![Upgrade Nodes](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%208.png)
