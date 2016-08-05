@@ -3,7 +3,8 @@
 ![Administration Server Repository Checks Pre State](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%203.png)
 ### Admin Repository Checks Page - Post Checks State
 ![Administration Server Repository Checks Post State](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%203a.png)
-
+## High Definition Mockup
+![Administration Server Repository Check](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/repo-check-1-comp.png)
 
 ### Annotations
 | # | Component | Description |
