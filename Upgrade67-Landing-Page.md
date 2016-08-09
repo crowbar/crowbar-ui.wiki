@@ -7,6 +7,19 @@
 ### High Definition Mockup
 ![Landing Page Design](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/landing-comp.png)
 
+### Page copy
+ In order to upgrade SUSE OpenStack Cloud from version 6 to 7, the following requirements must be met:
+* The Administration Server needs to have the latest SUSE OpenStack Cloud 6 updates installed. One of these updates will add the new upgrade routine to the Crowbar Web interface.
+* All other nodes need to have the latest SUSE OpenStack Cloud 6 updates and the latest SLES updates.
+* All allocated nodes need to be available. In addition, a free node with at least an equal amount of disk and memory space as the largest running node must be free of any workload and available. 
+
+Preliminary checks: 
+
+Pre-requirements to update SUSE OpenStack Cloud from version 6 to 7: 
+
+Note: Manual changes to the cloud during the upgrade process could lead to irrepairable damage to the cloud, the workloads running in it and the data they produce or consume. 
+
+
 ## Annotations
 | # | Component | Description |
 | --- | -------- | -------- |
