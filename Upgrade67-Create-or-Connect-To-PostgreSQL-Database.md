@@ -5,6 +5,10 @@
 ![Connect to Database](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%205a.png)
 ### Upgrade Database Configuration - Connect to Database - Errors
 ![Connect to Database - Errors](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%205b.png)
+## High Definition Mockups
+![Connect to a Database](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/connect-DB-comp.png)
+![Create a New Database](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/create-DB-comp.png)
+
 
 ### Annotations
 | # | Component | Description |
