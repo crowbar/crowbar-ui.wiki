@@ -19,7 +19,7 @@
 1. "Yes, cancel Upgrade" button triggers the "Cancelation routine".
 1. "Cancelation routine" consist on the following steps:
   1. SLES SP1 repositories are restored.
-  1. Cloud 6 repositories are restored.
+  1. User is informed that they should restore Cloud 6 repositories.
   1. Nodes Status is reverted from "upgrade" to "ready"
 1. Once "Cancelation routine" is completed, the Crowbar Administrator will be redirected to Cloud 6 Dashboard page.
 1. In case of failure in the "Cancelation routine", the Crowbar Administrator will be notified.
