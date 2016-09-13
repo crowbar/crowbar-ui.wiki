@@ -33,13 +33,15 @@
 1. "Username" field will be displayed on all cases and needs to meet the following restrictions:
     1. Required
     1. Minimum length: 4 characters
-    2. Maximum length: 250 characters
+    2. Maximum length: 63 characters
     3. Only Alphanumeric characters are allowed
+    4. Must begin with a letter [a-zA-Z] or an underscore
 1. "Password" field will be displayed on all cases and needs to meet the following restrictions:
     1. Required
     1. Minimum length: 4 characters
-    1. Maximum length: 250 characters
-    1. Only Alphanumeric characters are allowed (Special characters? Encoding? UTF-8?)
+    1. Maximum length: 63 characters
+    1. Alphanumeric and special characters are allowed
+    1. Must begin with any alphanumeric character or an underscore
 1. When "Create a new Postgres DB" tab is selected:
   1. "Create Database" button:
     1. Is displayed.
@@ -57,13 +59,14 @@
   1. "Table Prefix" field will be displayed when "Connect to an existing Postgres DB" is selected and needs to meet the following restrictions:
     1. Required
     1. Minimum length: 4 characters
-    1. Maximum length: 250 characters
-    1. Only Alphanumeric characters are allowed (Special characters? Encoding? UTF-8?)
+    1. Maximum length: 63 characters (see https://www.postgresql.org/docs/current/static/sql-syntax-lexical.html#SQL-SYNTAX-IDENTIFIERS)
+    1. Alphanumeric and special characters are allowed
+    1. Must begin with any alphanumeric character or an underscore
   1. "Server" field will be displayed when "Connect to an existing Postgres DB" is selected and needs to meet the following restrictions:
     1. Required
-    1. Minimum length: 7 characters
-    1. Maximum length: 15 characters
-    1. Only numbers and period characters are allowed (IPv6? Hostnames?)
+    1. Maximum length: 63 characters (see "getconf HOST_NAME_MAX")
+    1. Numbers and period characters are allowed (only IPv4)
+    1. Hostnames are allowed
   1. "Port" field will be displayed when "Connect to an existing Postgres DB" is selected and needs to meet the following restrictions:
     1. Required
     1. Minimum length: 1 character
