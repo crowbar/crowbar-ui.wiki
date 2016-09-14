@@ -15,4 +15,6 @@
 
 ## Detailed Information:
 
+Detailed information about the sizing and margins of the wizard can be found here: ![](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/details.png)
+
 Detailed information about buttons can be found in a [PDF file here](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/crowbar-upgrade-button-states.pdf)
