@@ -58,7 +58,7 @@
 1. When "Connect to an existing Postgres DB" button is selected:
   1. "Database name" field will be displayed when "Connect to an existing Postgres DB" is selected and needs to meet the following restrictions:
     1. Required
-    1. Minimum length: 4 characters
+    1. Minimum length: 1 characters
     1. Maximum length: 63 characters (see https://www.postgresql.org/docs/current/static/sql-syntax-lexical.html#SQL-SYNTAX-IDENTIFIERS)
     1. Alphanumeric and special characters are allowed
     1. Must begin with any alphanumeric character or an underscore
