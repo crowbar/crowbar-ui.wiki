@@ -4,6 +4,9 @@
 ### Add-On Product Repository Checks Page - Post Checks  State
 ![AddOn Product Repository Checks](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%206a.png)
 
+### High Definition Mockup
+![](https://github.com/crowbar/crowbar-ui/blob/wiki-assets/upgrade67/repo-check-2-comp.png)
+
 ### Annotations
 | # | Component | Description |
 | -------- | -------- | -------- |
