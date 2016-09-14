@@ -34,7 +34,7 @@
     1. Required
     1. Minimum length: 4 characters
     2. Maximum length: 63 characters
-    3. Only Alphanumeric characters are allowed
+    3. Only Alphanumeric characters or underscores are allowed
     4. Must begin with a letter [a-zA-Z] or an underscore
 1. "Password" field will be displayed on all cases and needs to meet the following restrictions:
     1. Required
