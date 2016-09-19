@@ -6,6 +6,8 @@
 ![Checks Complete](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%201a.png)
 ### High Definition Mockup
 ![Landing Page Design](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/landing-comp.png)
+![Landing Page Design](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/landing-comp2.png)
+![Landing Page Design](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/landing-comp3.png)
 
 ### Page copy
  In order to upgrade SUSE OpenStack Cloud from version 6 to 7, the following requirements must be met:
