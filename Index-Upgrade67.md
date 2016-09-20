@@ -7,7 +7,7 @@
 1. [Upgrade Administration Server](Upgrade67-Administration-Server)
 1. [Create or Connect to PostgreSQL Database](Upgrade67-Create or-Connect-To-PostgreSQL-Database)
 1. [Add-On Product Repository Checks](Upgrade67-AddOn-Product-Repository-Checks)
-1. [Migrate OpenStack DB](Upgrade67-Migrate-OpenStackDB)
+1. [Stop OpenStack Services](Upgrade67-Stop-OpenStack-Services)
 1. [Upgrade Nodes](Upgrade67-Nodes)
 
 ### Cancel Upgrade
