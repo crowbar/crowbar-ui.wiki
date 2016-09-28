@@ -16,9 +16,9 @@
 | 1.1   | Preliminary Check Item   | Name of the Preliminary Check and it status.  |
 | 1.2   | Check Button  | Enabled by default, on mouseOver show the hover state and once the user clicks this button, it will be disabled and a spinner will be displayed if the action takes more than 2 seconds. This button will be re-enabled if any preliminary check failed.  |
 | 2   | Upgrade Mode Section  | Contains generic information, and, once all checks have passed upgrade mode specific information. In case of normal mode, the "proceed in normal mode" button is enabled once the checks have passed. |
-| 2a   | Proceed in Normal Mode Button  | This button is just for confirmation. Once clicked the "Begin Upgrade" button will be enabled. |
+| 2.1   | Proceed in Normal Mode Button  | This button is just for confirmation. Once clicked the "Begin Upgrade" button will be enabled. |
 | 3   | Begin Upgrade Section  | Contains information the "Begin Upgrade" button as well as information about it |
-| 3a   | Begin Upgrade Button   | This button will be enabled when the preliminary checks all return success, and in case of normal mode, the "proceed in normal mode" button has been clicked. On mouseOver show the hover state. When clicked, the [Backup Administration Server page](Upgrade67-Backup-Administration-Server) will be displayed.  |
+| 3.1   | Begin Upgrade Button   | This button will be enabled when the preliminary checks all return success, and in case of normal mode, the "proceed in normal mode" button has been clicked. On mouseOver show the hover state. When clicked, the [Backup Administration Server page](Upgrade67-Backup-Administration-Server) will be displayed.  |
 
 ## Business Rules
 1. Upgrade process flow can only be accessed by the Crowbar Administrator.
