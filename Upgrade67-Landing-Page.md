@@ -7,6 +7,7 @@
 ### High Definition Mockup
 ![Landing Page Design](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/landing-comp.png)
 ![Landing Page Design](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/landing-comp1.png)
+![Landing Page Design](https://github.com/crowbar/crowbar-ui/blob/wiki-assets/upgrade67/landing%20page2a.png)
 ![Landing Page Design](https://github.com/crowbar/crowbar-ui/blob/wiki-assets/upgrade67/landing%20page2.png)
 ![Landing Page Design](https://github.com/crowbar/crowbar-ui/blob/wiki-assets/upgrade67/landing%20page3.png)
 
