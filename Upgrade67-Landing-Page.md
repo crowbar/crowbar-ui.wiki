@@ -1,9 +1,6 @@
-
-## Wireframes
+## Wireframe
 ### Landing Page - Preliminary Checks
-![Preliminary Checks](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%201.png)
-### Landing Page - Checks Complete
-![Checks Complete](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%201a.png)
+
 ### High Definition Mockup
 ![Landing Page Design](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/landing-comp.png)
 ![Landing Page Design](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/landing-comp1.png)
@@ -15,8 +12,7 @@
 ## Annotations
 | # | Component | Description |
 | --- | -------- | -------- |
-| 0 | Introduction Section | Introduces the upgrade process. |
-| 1   | Preliminary Check Section  | Contains a status list of the preliminary checks, and a "Check" button |
+| 1   | Preliminary Check Section  | Contains information, a status list of the preliminary checks, and a "Check" button |
 | 1.1   | Preliminary Check Item   | Name of the Preliminary Check and it status.  |
 | 1.2   | Check Button  | Enabled by default, on mouseOver show the hover state and once the user clicks this button, it will be disabled and a spinner will be displayed if the action takes more than 2 seconds. This button will be re-enabled if any preliminary check failed.  |
 | 2   | Upgrade Mode Section  | Contains generic information, and, once all checks have passed upgrade mode specific information. In case of normal mode, the "proceed in normal mode" button is enabled once the checks have passed. |
