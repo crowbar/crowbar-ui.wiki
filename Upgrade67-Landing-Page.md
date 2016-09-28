@@ -11,27 +11,18 @@
 ![Landing Page Design](https://github.com/crowbar/crowbar-ui/blob/wiki-assets/upgrade67/landing%20page2.png)
 ![Landing Page Design](https://github.com/crowbar/crowbar-ui/blob/wiki-assets/upgrade67/landing%20page3.png)
 
-### Page copy
- In order to upgrade SUSE OpenStack Cloud from version 6 to 7, the following requirements must be met:
-* The Administration Server needs to have the latest SUSE OpenStack Cloud 6 updates installed. One of these updates will add the new upgrade routine to the Crowbar Web interface.
-* All other nodes need to have the latest SUSE OpenStack Cloud 6 updates and the latest SLES updates.
-* All allocated nodes need to be available. In addition, a free node with at least an equal amount of disk and memory space as the largest running node must be free of any workload and available. 
-
-Preliminary checks: 
-
-Pre-requirements to update SUSE OpenStack Cloud from version 6 to 7: 
-
-Note: Manual changes to the cloud during the upgrade process could lead to irrepairable damage to the cloud, the workloads running in it and the data they produce or consume. 
-
 
 ## Annotations
 | # | Component | Description |
 | --- | -------- | -------- |
-| 0 | Introduction Section | Introduces the upgrade process. Includes a list of requirements to be met in order to pass the preliminary checks and a warning that any manual changes to the cloud could lead to cloud, workload or data loss. |
+| 0 | Introduction Section | Introduces the upgrade process. |
 | 1   | Preliminary Check Section  | Contains a status list of the preliminary checks, and a "Check" button |
 | 1.1   | Preliminary Check Item   | Name of the Preliminary Check and it status.  |
 | 1.2   | Check Button  | Enabled by default, on mouseOver show the hover state and once the user clicks this button, it will be disabled and a spinner will be displayed if the action takes more than 2 seconds. This button will be re-enabled if any preliminary check failed.  |
-| 2   | Begin Upgrade Button   | This button will be enabled when the preliminary checks all return success. On mouseOver show the hover state. When clicked, the [Backup Administration Server page](Upgrade67-Backup-Administration-Server) will be displayed.  |
+| 2   | Upgrade Mode Section  | Contains generic information, and, once all checks have passed upgrade mode specific information. In case of normal mode, the "proceed in normal mode" button is enabled once the checks have passed. |
+| 2a   | Proceed in Normal Mode Button  | This button is just for confirmation. Once clicked the "Begin Upgrade" button will be enabled. |
+| 3   | Begin Upgrade Section  | Contains information the "Begin Upgrade" button as well as information about it |
+| 3a   | Begin Upgrade Button   | This button will be enabled when the preliminary checks all return success, and in case of normal mode, the "proceed in normal mode" button has been clicked. On mouseOver show the hover state. When clicked, the [Backup Administration Server page](Upgrade67-Backup-Administration-Server) will be displayed.  |
 
 ## Business Rules
 1. Upgrade process flow can only be accessed by the Crowbar Administrator.
@@ -42,8 +33,10 @@ Note: Manual changes to the cloud during the upgrade process could lead to irrep
   1. If High Availability module is available, its health check pass
   1. There is a free node as large as the largest running node
 1. "Check" button is enabled by default.
-1. "Check" button is disabled when all preliminary checks are successful.
-1. "Begin Upgrade" button is disabled until all preliminary checks are successful.
+1. "Check" button is enabled but set to a secondary button when all preliminary checks are successful and the Upgrade Mode section is enabled.
+1. Depending upon the determined upgrade mode the one of two things happens
+  1. Normal Mode: information about normal mode and a "proceed with in normal mode" button is displayed when all checks succeed
+  1. Non-Disruptive Mode: information about non-disruptive mode is shown and "Begin Upgrade" section and button is enabled when all checks succeed.
 1. "Begin Upgrade" button changes the status of the nodes to "upgrade".
 1. When clicked, "Begin Upgrade" button redirects the user to [Backup the Administration Server page](Upgrade67-Backup-Administration-Server).
 1. In case of preliminary checks failure, the Crowbar Administrator is notified.
