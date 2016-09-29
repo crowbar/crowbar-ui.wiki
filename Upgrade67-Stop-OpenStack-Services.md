@@ -1,7 +1,10 @@
 ## Wireframes
 ###  Stop OpenStack Services
 ![ Stop OpenStack Services](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%207.png)
-
+## High Definition Mockups
+![](https://github.com/crowbar/crowbar-ui/blob/wiki-assets/upgrade67/openstack%20services_comp1.png)
+![](https://github.com/crowbar/crowbar-ui/blob/wiki-assets/upgrade67/openstack%20services_comp2.png)
+![](https://github.com/crowbar/crowbar-ui/blob/wiki-assets/upgrade67/openstack%20services_comp3.png)
 
 ### Annotations
 | # | Component | Description |
