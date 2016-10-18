@@ -3,8 +3,7 @@
 ### Upgrade Nodes
 ![Upgrade Nodes](https://github.com/crowbar/crowbar-angular/blob/wiki-assets/upgrade67/step%208.png)
 ### High Definition Mockups
-![Upgrade Nodes](https://github.com/crowbar/crowbar-ui/blob/wiki-assets/upgrade67/node-upgrade-comp1.png)
-![Upgrade Nodes](https://github.com/crowbar/crowbar-ui/blob/wiki-assets/upgrade67/node-upgrade-comp2.png)
+![Upgrade Nodes](https://github.com/crowbar/crowbar-ui/blob/wiki-assets/upgrade67/node-upgrade-comp3.png)
 
 
 ### Annotations
