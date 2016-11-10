@@ -60,13 +60,13 @@
     1. Required
     1. Minimum length: 1 characters
     1. Maximum length: 63 characters (see https://www.postgresql.org/docs/current/static/sql-syntax-lexical.html#SQL-SYNTAX-IDENTIFIERS)
-    1. Alphanumeric and special characters are allowed
+    1. Alphanumeric characters and underscores (_) are allowed
     1. Must begin with any alphanumeric character or an underscore
   1. "Server" field will be displayed when "Connect to an existing Postgres DB" is selected and needs to meet the following restrictions:
     1. Required
-    1. Maximum length: 63 characters (see http://stackoverflow.com/questions/3523028/valid-characters-of-a-hostname)
+    1. Maximum length: 253 characters (see http://stackoverflow.com/questions/3523028/valid-characters-of-a-hostname and https://en.wikipedia.org/wiki/Hostname#Restrictions_on_valid_hostnames)
     1. Numbers and period characters are allowed (only IPv4)
-    1. Hostnames are allowed - alphanumeric characters and hyphens (-), cannot start/end with digits or hyphen (see http://stackoverflow.com/questions/3523028/valid-characters-of-a-hostname)
+    1. Hostnames/FQDNs are allowed - alphanumeric characters, hyphens (-) and dots (.), cannot start/end with digits or hyphen (see http://stackoverflow.com/questions/3523028/valid-characters-of-a-hostname and https://en.wikipedia.org/wiki/Hostname#Restrictions_on_valid_hostnames)
   1. "Port" field will be displayed when "Connect to an existing Postgres DB" is selected and needs to meet the following restrictions:
     1. Required
     1. Minimum length: 1 character
