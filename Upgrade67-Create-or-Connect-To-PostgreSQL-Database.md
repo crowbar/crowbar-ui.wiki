@@ -84,6 +84,7 @@
   1. If the database connection is successfully made, the "Next" button will be enabled.
 1. "Next" button is disabled by default.
 1. When clicked, "Next" button will redirect the Crowbar Administrator to [Add-On Product Repository Check](Upgrade67-AddOn-Product-Repository-Checks).
+1. If the database has already been created or connected when the user accesses the page, the main title of the page should state "This step has been completed. Click on button labeled "Next" to continue the upgrade process." 
 
 ## Test Cases
 ### TC.UPGRADE.DATABASE.NEW.01
